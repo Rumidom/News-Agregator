@@ -1,93 +1,118 @@
 {
   "BBC": [
     {
-      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
       "date": "2026-11-28",
-      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
       "date": "2026-11-28",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
       "date": "2026-11-28",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Pharmacies get new powers to swap prescriptions during shortages",
+      "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
       "date": "2026-11-28",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
       "date": "2026-11-28",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
     {
-      "title": "Afghanistan school blast kills 7 students, injures up to 99",
+      "title": "Running out of options, Israel\u2019s Netanyahu offers power sharing deal to main rival Eisenkot",
+      "date": "2026-11-28",
+      "url": "https://edition.cnn.com/2026/11/28/world/israel-netanyahu-power-sharing-intl"
+    },
+    {
+      "title": "MSF \u2018outraged\u2019 as two workers killed in Israeli strike on Gaza",
+      "date": "2026-11-28",
+      "url": "https://edition.cnn.com/2026/11/28/middleeast/msf-gaza-israel-deaths-intl"
+    },
+    {
+      "title": "Afghanistan school blast kills 10 students, injures more than 110",
       "date": "2026-11-28",
       "url": "https://edition.cnn.com/2026/11/28/asia/afghan-school-explosion-intl"
     },
     {
-      "title": "Costa Rica bars UN special rapporteur on Palestinian territories from entering country over \u2018links to terrorist acts\u2019",
+      "title": "Argentina loses bid to halt UK-backed oil exploration near contested Falkland Islands",
       "date": "2026-11-28",
-      "url": "https://edition.cnn.com/2026/11/27/americas/costa-rica-francesca-albanese-un-palestinians-intl-latam"
+      "url": "https://edition.cnn.com/2026/11/28/americas/argentina-falklands-uk-oil-drilling-rejected-intl"
+    },
+    {
+      "title": "What\u2019s behind Trump\u2019s post about Iraq?",
+      "date": "2026-11-28",
+      "url": "https://edition.cnn.com/2026/11/27/middleeast/iraq-kurdish-trump-al-zaidi-intl"
     }
   ],
   "NPR": [
     {
-      "title": "Explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
+      "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
       "date": "2026-11-28",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york"
     },
     {
-      "title": "New wave of Democratic attorneys general may reshape the justice system",
+      "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
       "date": "2026-11-28",
-      "url": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas"
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing"
+    },
+    {
+      "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+      "date": "2026-11-28",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart"
+    },
+    {
+      "title": "Perspective: A hero's name lives on",
+      "date": "2026-11-28",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on"
+    },
+    {
+      "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+      "date": "2026-11-28",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
     }
   ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "Security tries to remove Palestinian flag at Selfridges on Black Friday",
+      "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
       "date": "2026-11-28",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/security-tries-to-remove-palestinian-flag-at-selfridges-on-black-friday?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss"
     },
     {
-      "title": "Israel unity government talks stall: What happens now?",
+      "title": "\u2018GTA: West Bank Edition\u2019 shows reality of life for Palestinians",
       "date": "2026-11-28",
-      "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss"
     },
     {
-      "title": "The perfect storm behind Congo\u2019s deadliest Ebola outbreak",
+      "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
       "date": "2026-11-28",
-      "url": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss"
     },
     {
-      "title": "Two visions of Spain collide as voters weigh PM Sanchez\u2019s record",
+      "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
       "date": "2026-11-28",
-      "url": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss"
     },
     {
-      "title": "Why is Trump backing Iraq\u2019s anti-smuggling campaign?",
+      "title": "Will Spain vote in the right wing for the first time in 50 years?",
       "date": "2026-11-28",
-      "url": "https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss"
     }
   ],
   "NBC News": [
     {
-      "title": "Macy\u2019s Thanksgiving Day Parade marches on after delay",
+      "title": "Multiple aftershocks follow 5-magnitude earthquake near L.A.",
       "date": "2026-11-28",
-      "url": "https://www.nbcnews.com/nightly-news/video/macy-s-thanksgiving-day-parade-marches-on-after-delay-274287685668"
-    },
-    {
-      "title": "Zelenskyy questions Trump\u2019s \u2018strange\u2019 reference to Putin as a \u2018friend\u2019",
-      "date": "2026-11-28",
-      "url": "https://www.nbcnews.com/world/ukraine/zelenskyy-questions-trumps-strange-reference-putin-friend-rcna611653"
+      "url": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686"
     },
     {
       "title": "A toxic detonation in Iowa, and a Founding Father impersonator gets arrested: The news quiz",
@@ -95,17 +120,22 @@
       "url": "https://www.nbcnews.com/news/news-quiz/iowa-detonation-founding-father-arrest-news-quiz-rcna611282"
     },
     {
-      "title": "A toxic detonation in Iowa, and a Founding Father impersonator gets arrested: The news quiz",
+      "title": "Arizona father arrested in toddler\u2019s Thanksgiving Day drowning",
       "date": "2026-11-28",
-      "url": "https://www.nbcnews.com/news/news-quiz/iowa-detonation-founding-father-arrest-news-quiz-rcna611282"
+      "url": "https://www.nbcnews.com/news/us-news/arizona-father-arrested-toddler-sons-thanksgiving-day-drowning-rcna611696"
     },
     {
-      "title": "Zelenskyy questions Trump\u2019s \u2018strange\u2019 reference to Putin as a \u2018friend\u2019",
+      "title": "Multiple aftershocks follow 5-magnitude earthquake near L.A.",
       "date": "2026-11-28",
-      "url": "https://www.nbcnews.com/world/ukraine/zelenskyy-questions-trumps-strange-reference-putin-friend-rcna611653"
+      "url": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686"
+    },
+    {
+      "title": "Former NBA star Chris Bosh\u2019s Texas home burns in massive fire",
+      "date": "2026-11-28",
+      "url": "https://www.nbcnews.com/news/us-news/chris-bosh-home-texas-burns-massive-fire-rcna611679"
     }
   ],
   "_meta": {
-    "updated_at": "2026-11-28T09:00:38.108209"
+    "updated_at": "2026-11-28T21:00:38.127377"
   }
 }
