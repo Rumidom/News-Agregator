@@ -1,85 +1,141 @@
 {
   "BBC": [
     {
-      "title": "Watch: Questions remain as People's Party claims victory in Spain's election",
+      "title": "Watch: Spain's far right eyeing role in power for first time in 51 years",
       "date": "2026-11-30",
       "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Government to unveil 'once-in-a-generation' curriculum overhaul in England",
+      "title": "I saved my own grandchild from dying at scandal-hit maternity unit",
       "date": "2026-11-30",
-      "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+      "date": "2026-11-30",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Sound of 2027: Meet your new favourite artists",
+      "date": "2026-11-30",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wr39prelgo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "NHS blood test could help solve thousands of mystery cancer cases",
       "date": "2026-11-30",
       "url": "https://www.bbc.co.uk/news/articles/ck62pw71237wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Samaritans boss rejects calls to halt closures despite row with volunteers",
-      "date": "2026-11-30",
-      "url": "https://www.bbc.co.uk/news/articles/cm93rdv2237vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
-      "date": "2026-11-30",
-      "url": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
     {
-      "title": "Conservatives win Spain\u2019s election but need far right to govern, ending 8 years of PM S\u00e1nchez",
+      "title": "S\u00e1nchez steps down as Socialist Party leader as Spain\u2019s far right set to play kingmaker to conservatives",
       "date": "2026-11-30",
       "url": "https://edition.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl"
     },
     {
-      "title": "Kim Jong Un to visit China at invitation of Xi Jinping, state media says",
+      "title": "Philippines former leader Duterte goes on trial at ICC for crimes against humanity",
       "date": "2026-11-30",
-      "url": "https://edition.cnn.com/2026/11/29/asia/xi-jinping-invites-north-koreas-kim-jong-un-to-visit-intl-hnk"
+      "url": "https://edition.cnn.com/2026/11/30/asia/philippines-duterte-icc-intl-hnk"
+    },
+    {
+      "title": "Exclusive: Iran\u2019s top security official vows to inflict \u2018economic crisis\u2019 if US restarts conflict",
+      "date": "2026-11-30",
+      "url": "https://edition.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk"
+    },
+    {
+      "title": "Spain\u2019s election delivers another blow to Europe\u2019s shrinking left. Who\u2019s still standing?",
+      "date": "2026-11-30",
+      "url": "https://edition.cnn.com/2026/11/30/europe/spain-right-wing-vox-peoples-party-europe-intl"
+    },
+    {
+      "title": "The International Space Station is winding down. China\u2019s version just hosted a Pakistani astronaut in historic first",
+      "date": "2026-11-30",
+      "url": "https://edition.cnn.com/2026/11/30/china/china-tiangong-space-station-hosts-pakistan-astronaut-intl-hnk"
     }
   ],
-  "NPR": [],
+  "NPR": [
+    {
+      "title": "Could today's AI data centers become tomorrow's abandoned eyesores?",
+      "date": "2026-11-30",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt"
+    },
+    {
+      "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
+      "date": "2026-11-30",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson"
+    },
+    {
+      "title": "A simple sleep hack could improve your health",
+      "date": "2026-11-30",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health"
+    },
+    {
+      "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
+      "date": "2026-11-30",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice"
+    },
+    {
+      "title": "Morning news brief",
+      "date": "2026-11-30",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief"
+    }
+  ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "Israel to seek death penalty for Palestinian in first case under new law",
+      "title": "Trump to Gaza: How will Spain\u2019s right-wing win change its foreign policy?",
       "date": "2026-11-30",
-      "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/11/30/trump-to-gaza-how-will-spains-right-wing-win-change-its-foreign-policy?traffic_source=rss"
     },
     {
-      "title": "ICE agent drags man out of shop, sprays people trying to intervene",
+      "title": "Houthis say \u2018peace\u2019 proposal sent to Oman for mediation with Saudis",
       "date": "2026-11-30",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss"
     },
     {
-      "title": "Spain\u2019s Feijoo claims election victory, calls for \u2018decisive change\u2019",
+      "title": "Will AI make us stupid? Some studies already point to declining cognition",
       "date": "2026-11-30",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss"
+      "url": "https://www.aljazeera.com/economy/2026/11/30/will-ai-make-us-stupid-some-studies-already-point-to-declining-cognition?traffic_source=rss"
     },
     {
-      "title": "Hundreds of Myanmar nationalists protest UN court\u2019s genocide ruling",
+      "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
       "date": "2026-11-30",
-      "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss"
     },
     {
-      "title": "Why Argentina\u2019s Congress passed gambling restrictions after years of delay",
+      "title": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
       "date": "2026-11-30",
-      "url": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss"
+      "url": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss"
     }
   ],
   "NBC News": [
     {
-      "title": "49ers\u2019 Kyle Juszczyk says Nick Emmanwori \u2018crossed the line\u2019 in comments about wife",
+      "title": "Spain\u2019s People Party\u2019s supporters celebrate win over incumbent Socialists",
       "date": "2026-11-30",
-      "url": "https://www.nbcnews.com/sports/nfl/kyle-juszczyk-nick-emmanwori-comments-wife-49ers-seahawks-rcna611911"
+      "url": "https://www.nbcnews.com/video/spain-s-people-party-s-supporters-celebrate-win-over-incumbent-socialists-274336837861"
     },
     {
       "title": "49ers\u2019 Kyle Juszczyk says Nick Emmanwori \u2018crossed the line\u2019 in comments about wife",
       "date": "2026-11-30",
       "url": "https://www.nbcnews.com/sports/nfl/kyle-juszczyk-nick-emmanwori-comments-wife-49ers-seahawks-rcna611911"
+    },
+    {
+      "title": "Live updates: 219+ best Cyber Monday deals from Walmart, Apple, Amazon and more",
+      "date": "2026-11-30",
+      "url": "https://www.nbcnews.com/select/shopping/best-cyber-monday-deals-11-30-2026-rcna611892"
+    },
+    {
+      "title": "Spain\u2019s right triumphs, cheering Trump and sending shockwaves across Europe",
+      "date": "2026-11-30",
+      "url": "https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928"
+    },
+    {
+      "title": "NFL Week 12: A playoff hopeful stays alive, and the 49ers make a massive comeback",
+      "date": "2026-11-30",
+      "url": "https://www.nbcnews.com/sports/nfl/nfl-week-12-recap-result-san-francisco-49ers-new-york-giants-rcna611875"
     }
   ],
   "_meta": {
-    "updated_at": "2026-11-30T01:00:38.281820"
+    "updated_at": "2026-11-30T09:00:38.390173"
   }
 }
