@@ -1,89 +1,141 @@
 {
   "BBC": [
     {
-      "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+      "title": "Power of attorney expert tried to seize control of elderly sisters' money, BBC finds",
       "date": "2026-12-01",
-      "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Vital pancreatic cancer drug supplies improve after shortage",
+      "title": "Watch: BBC confronts solicitor who tried to take control of elderly sisters' finances",
       "date": "2026-12-01",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/cxj05enzn707o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "US judge pauses Fort Hood attacker's planned execution",
+      "title": "Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary",
       "date": "2026-12-01",
-      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmd617633dp5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+      "date": "2026-12-01",
+      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Met Office issues amber weather warning as heavy rain could bring floods to parts of UK",
       "date": "2026-12-01",
       "url": "https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "How gaming chip maker Nvidia became an AI giant worth trillions \u2013 in charts",
-      "date": "2026-12-01",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
     }
   ],
-  "CNN": [],
-  "NPR": [],
+  "CNN": [
+    {
+      "title": "\u2018Slopaganda\u2019 is Oxford\u2019s Word of the Year",
+      "date": "2026-12-01",
+      "url": "https://edition.cnn.com/2026/12/01/world/slopaganda-oxford-word-year-intl-scli"
+    },
+    {
+      "title": "Kwame Adusei on Ghanaian fashion, designing for curves and dressing beyond gender",
+      "date": "2026-12-01",
+      "url": "https://edition.cnn.com/world/africa/kwame-adusei-ghanaian-fashion-designing-for-curves-beyond-gender-spc"
+    },
+    {
+      "title": "Trump speaks to Netanyahu\u2019s rival for first time as Israeli leader is at risk of losing power",
+      "date": "2026-12-01",
+      "url": "https://edition.cnn.com/2026/12/01/middleeast/rump-eisenkot-phone-call-netanyahu-power-intl"
+    },
+    {
+      "title": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says",
+      "date": "2026-12-01",
+      "url": "https://edition.cnn.com/2026/12/01/middleeast/israel-committed-war-crimes-un-investigation-intl"
+    },
+    {
+      "title": "Weeks after ghosting Trump, North Korea\u2019s Kim gets the red carpet treatment in China. Here\u2019s why that matters",
+      "date": "2026-12-01",
+      "url": "https://edition.cnn.com/2026/12/01/asia/weeks-after-hosting-trump-north-koreas-kim-gets-red-carpet-treatment-in-china-intl-hnk"
+    }
+  ],
+  "NPR": [
+    {
+      "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
+      "date": "2026-12-01",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth"
+    },
+    {
+      "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+      "date": "2026-12-01",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+    },
+    {
+      "title": "How the Trump administration is using a post-9/11 counterterrorism tool at home",
+      "date": "2026-12-01",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6032881/trump-administration-counterterrorism-tool"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
+      "date": "2026-12-01",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+    },
+    {
+      "title": "Fewer customers, fewer jobs: the economic price of Trump's mass deportations",
+      "date": "2026-12-01",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs"
+    }
+  ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+      "title": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
       "date": "2026-12-01",
-      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss"
     },
     {
-      "title": "Estonia shuts its border with Russia",
+      "title": "Why is North Korea\u2019s Kim Jong Un visiting China now?",
       "date": "2026-12-01",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss"
     },
     {
-      "title": "First Palestinian to face death penalty under new law",
+      "title": "Russian daytime attacks kill four people in Ukraine\u2019s capital, Kyiv",
       "date": "2026-12-01",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss"
     },
     {
-      "title": "French athletes face charges for trespassing on Chilean geoglyph site",
+      "title": "Palestine weekly: Israel kills Gaza officials; settlers run amok",
       "date": "2026-12-01",
-      "url": "https://www.aljazeera.com/news/2026/12/1/french-athletes-face-charges-over-trespassing-on-chilean-geoglyph-site?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss"
     },
     {
-      "title": "Lawmakers in Chile vote down impeachment bid against justice minister",
+      "title": "Uzbekistan\u2019s Sindarov leads Gukesh 4-2 in World Chess Championship",
       "date": "2026-12-01",
-      "url": "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister?traffic_source=rss"
+      "url": "https://www.aljazeera.com/sports/2026/12/1/uzbekistans-sindarov-leads-gukesh-4-2-in-world-chess-championship?traffic_source=rss"
     }
   ],
   "NBC News": [
     {
-      "title": "Canadian government says its networks were hit by malicious actor using AI tools",
+      "title": "The future of the AI boom and Nvidia could turn on what Jensen Huang tells Congress",
       "date": "2026-12-01",
-      "url": "https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113"
+      "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
     },
     {
-      "title": "After New Hampshire road rage crash, officials find skeletal remains in vehicle",
+      "title": "Schumer or Van Hollen? Democrats get ready to pick a Senate majority leader",
       "date": "2026-12-01",
-      "url": "https://www.nbcnews.com/news/us-news/new-hampshire-road-rage-crash-officials-find-skeletal-remains-vehicle-rcna612110"
+      "url": "https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891"
     },
     {
-      "title": "Vance and El-Sayed meet after clashing on the midterm campaign trail",
+      "title": "Kim Jong Un arrives for first state visit to China, following close behind Trump",
       "date": "2026-12-01",
-      "url": "https://www.nbcnews.com/politics/congress/jd-vance-abdul-el-sayed-meet-clashing-midterm-campaign-trail-rcna612101"
+      "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927"
     },
     {
-      "title": "Suspect who said he was \u2018Grand Theft Auto\u2019 character is accused in D.C. crime spree",
+      "title": "Judge halts execution of Fort Hood shooter days before firing squad",
       "date": "2026-12-01",
-      "url": "https://www.nbcnews.com/news/us-news/suspect-said-was-grand-theft-auto-character-accused-dc-crime-spree-rcna612088"
+      "url": "https://www.nbcnews.com/nightly-news/video/judge-halts-execution-of-fort-hood-shooter-days-before-firing-squad-274392133996"
     },
     {
-      "title": "Suspect who said he was \u2018Grand Theft Auto\u2019 character is accused in D.C. crime spree",
+      "title": "Inside the fight between MLB players and owners as a lockout looms",
       "date": "2026-12-01",
-      "url": "https://www.nbcnews.com/news/us-news/suspect-said-was-grand-theft-auto-character-accused-dc-crime-spree-rcna612088"
+      "url": "https://www.nbcnews.com/sports/mlb/mlb-lockout-owners-players-union-baseball-salary-cap-rcna607122"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-01T01:00:39.657955"
+    "updated_at": "2026-12-01T09:00:38.731475"
   }
 }
