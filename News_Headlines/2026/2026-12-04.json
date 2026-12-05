@@ -1,136 +1,141 @@
 {
   "BBC": [
     {
-      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+      "date": "2026-12-04",
+      "url": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
+      "date": "2026-12-04",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
       "date": "2026-12-04",
       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
+      "title": "Watch: What we know about deadly accident at nuclear research centre in Sarov",
       "date": "2026-12-04",
-      "url": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Watch: Packages stolen from doorways tracked by BBC",
+      "title": "Moscow's claims of Burnham-Macron call 'a new low', say UK and France",
       "date": "2026-12-04",
-      "url": "https://www.bbc.co.uk/news/videos/cm752x3l25eno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Man charged with 110 online child abuse offences",
-      "date": "2026-12-04",
-      "url": "https://www.bbc.co.uk/news/articles/cvze7jkgr5l2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
-      "date": "2026-12-04",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
+    {
+      "title": "Foreigners among hostages taken in attack on Pakistan\u2019s largest copper mine",
+      "date": "2026-12-04",
+      "url": "https://edition.cnn.com/2026/12/04/asia/pakistan-hostage-balochistan-latam-intl"
+    },
+    {
+      "title": "Cuba scrambles fighter jet after mystery plane drops leaflets demanding freedom over Havana",
+      "date": "2026-12-04",
+      "url": "https://edition.cnn.com/2026/12/04/americas/cuba-jets-mystery-plane-intl-latam"
+    },
     {
       "title": "Five killed in incident at secretive Russian nuclear research facility, authorities say",
       "date": "2026-12-04",
       "url": "https://edition.cnn.com/2026/12/04/europe/fatalities-research-institute-russian-nuclear-center-intl"
     },
     {
-      "title": "How a US strike on a school came to define a small Iranian city",
+      "title": "Russia is amplifying a phone call Britain and France say never happened. Here\u2019s why",
       "date": "2026-12-04",
-      "url": "https://edition.cnn.com/2026/12/04/middleeast/iran-school-strike-us-investigation-intl"
+      "url": "https://edition.cnn.com/2026/12/04/europe/russia-likely-fake-phone-call-analysis-intl"
     },
     {
-      "title": "US military tightens off-duty drinking rules and imposes curfew after string of criminal conduct by servicemen in Japan",
+      "title": "British man inspired by TV serial killer Dexter jailed for gruesome murder",
       "date": "2026-12-04",
-      "url": "https://edition.cnn.com/2026/12/04/asia/japan-us-forces-drinking-curfew-intl-hnk"
-    },
-    {
-      "title": "How young love, money and greed led to an influencer\u2019s murder",
-      "date": "2026-12-04",
-      "url": "https://edition.cnn.com/2026/12/03/china/hong-kong-crime-abby-choi-murder-trial-intl-hnk"
+      "url": "https://edition.cnn.com/2026/12/04/uk/british-man-inspired-by-tv-serial-killer-dexter-jailed-for-gruesome-murder"
     }
   ],
   "NPR": [
     {
-      "title": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
+      "title": "Federal court allows Kennedy Center's main building to close for renovations",
       "date": "2026-12-04",
-      "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations"
     },
     {
-      "title": "Frozen bits of bats could harbor hints about the next spillover virus",
+      "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
       "date": "2026-12-04",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen"
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus"
     },
     {
-      "title": "What has an AI company done now?! The quiz has the answer",
+      "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
       "date": "2026-12-04",
-      "url": "https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz"
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
     },
     {
-      "title": "AI agents can save you money \u2014 but this is what you have to give up",
+      "title": "Planes drop leaflets over Havana calling for free Cuban elections",
       "date": "2026-12-04",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping"
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
     },
     {
-      "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+      "title": "FBI interviews former USAID officials about documents newly posted on agency website",
       "date": "2026-12-04",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries"
+      "url": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization"
     }
   ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "South Korean court lowers ex-President Yoon\u2019s sentence for drone incursions",
+      "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
       "date": "2026-12-04",
-      "url": "https://www.aljazeera.com/news/2026/12/4/south-korean-court-lowers-ex-president-yoons-sentence-for-drone-incursions?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss"
     },
     {
-      "title": "Italy\u2019s right has made Islam itself the enemy",
+      "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
       "date": "2026-12-04",
-      "url": "https://www.aljazeera.com/opinions/2026/12/4/italys-right-has-made-islam-itself-the-enemy?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss"
     },
     {
-      "title": "Chelsea vs Liverpool: Premier League \u2013 teams, prediction, lineups, start",
+      "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
       "date": "2026-12-04",
-      "url": "https://www.aljazeera.com/sports/2026/12/4/chelsea-vs-liverpool-premier-league-teams-prediction-lineups-start?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss"
     },
     {
-      "title": "Inside The Gambia\u2019s election: Why votes are cast with marbles and bells",
+      "title": "How Gukesh Dommaraju is inspiring India\u2019s next \u2018chess superheroes\u2019",
       "date": "2026-12-04",
-      "url": "https://www.aljazeera.com/news/2026/12/4/inside-the-gambias-election-why-votes-are-cast-with-marbles-and-bells?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss"
     },
     {
-      "title": "Iraq\u2019s prime minister has authority, but he is still searching for control",
+      "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
       "date": "2026-12-04",
-      "url": "https://www.aljazeera.com/opinions/2026/12/4/iraqs-prime-minister-has-authority-but-he-is-still-searching-for-control?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
     }
   ],
   "NBC News": [
     {
-      "title": "Democrats and Republicans grill Nvidia CEO Jensen Huang in Senate hearing",
+      "title": "U.S. F-16 goes down over Strait of Hormuz with pilot rescued by drone boat",
       "date": "2026-12-04",
-      "url": "https://www.nbcnews.com/nightly-news/video/democrats-and-republicans-grill-nvidia-ceo-jensen-huang-in-senate-hearing-274636357751"
+      "url": "https://www.nbcnews.com/video/u-s-f-16-goes-down-over-strait-of-hormuz-with-pilot-rescued-by-drone-boat-274691653560"
     },
     {
-      "title": "Incident at Russia\u2019s main nuclear research center kills 5",
+      "title": "Supreme Court allows Nidal Hasan's execution to move forward",
       "date": "2026-12-04",
-      "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771"
+      "url": "https://www.nbcnews.com/now/video/supreme-court-allows-nidal-hasan-s-execution-to-move-forward-274676805631"
     },
     {
-      "title": "Washington judge pauses state ban on transgender athletes in girls\u2019 sports at last minute",
+      "title": "Nvidia announces internal investigation into former executive over export control",
       "date": "2026-12-04",
-      "url": "https://www.nbcnews.com/politics/politics-news/judge-blocks-washington-state-transgender-sports-law-rcna612739"
+      "url": "https://www.nbcnews.com/video/nvidia-announces-internal-investigation-into-former-executive-over-export-control-274686533640"
     },
     {
-      "title": "They got their big break at the same school. Now they face off for a Big Ten title.",
+      "title": "Energy Sec. Wright says Jensen Huang lost his security clearance, \u2018unlikely\u2019 to get it back",
       "date": "2026-12-04",
-      "url": "https://www.nbcnews.com/sports/college-football/got-big-break-school-now-face-big-ten-title-rcna611904"
+      "url": "https://www.nbcnews.com/meet-the-press/video/energy-sec-wright-says-jensen-huang-lost-his-security-clearance-unlikely-to-get-it-back-274683461696"
     },
     {
-      "title": "Troy Aikman to leave ESPN after season, breaking up NFL's longest-tenured broadcast crew",
+      "title": "Former national security adviser John Bolton sentenced to six months in prison",
       "date": "2026-12-04",
-      "url": "https://www.nbcnews.com/video/troy-aikman-to-leave-espn-after-season-breaking-up-nfl-s-longest-tenured-broadcast-crew-274620997689"
+      "url": "https://www.nbcnews.com/now/video/former-national-security-adviser-john-bolton-sentenced-to-six-months-in-prison-274674245540"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-04T09:00:38.903105"
+    "updated_at": "2026-12-04T21:00:38.184433"
   }
 }
