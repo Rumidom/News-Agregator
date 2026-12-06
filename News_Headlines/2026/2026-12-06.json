@@ -1,36 +1,46 @@
 {
   "BBC": [
     {
-      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
       "date": "2026-12-06",
-      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "title": "Business secretary warns against laws to slow AI development",
       "date": "2026-12-06",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Surfer dies in shark attack in eastern Australia",
+      "title": "Two British men freed after 18 years in Dubai prison",
       "date": "2026-12-06",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "date": "2026-12-06",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "I let an AI agent organise my life and it became weirdly protective of me",
       "date": "2026-12-06",
       "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "'Letby doc court claim probe' and Burnham's 'undisclosed' Man City meetings",
-      "date": "2026-12-06",
-      "url": "https://www.bbc.co.uk/news/articles/cmrlg44gd28do?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
     {
-      "title": "8 killed, including foreign workers, after militants seize hostages at Canadian-run mine in Pakistan",
+      "title": "Canadian firm halts Pakistani mine project after foreign hostages killed in militant attack",
       "date": "2026-12-06",
       "url": "https://edition.cnn.com/2026/12/04/asia/pakistan-hostage-balochistan-latam-intl"
+    },
+    {
+      "title": "Ukraine finds a weak spot in Russia\u2019s military presence in Africa",
+      "date": "2026-12-06",
+      "url": "https://edition.cnn.com/2026/12/06/africa/ukraine-threatens-russias-presence-in-libya-intl"
+    },
+    {
+      "title": "India\u2019s plan to supersize its parliament has sparked fears for its democracy. Here\u2019s what to know",
+      "date": "2026-12-06",
+      "url": "https://edition.cnn.com/2026/12/06/india/india-delimitation-bill-explained-intl-hnk"
     },
     {
       "title": "Jaina Spagis, who offers a lifeline to San Bernardino\u2019s cats suffering on the streets, is the 2026 CNN Hero of the Year",
@@ -38,63 +48,84 @@
       "url": "https://edition.cnn.com/2026/12/05/world/cnn-hero-of-the-year-jaina-spagis-cats-of-san-bernardino-cnnheroes"
     }
   ],
-  "NPR": [],
+  "NPR": [
+    {
+      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+      "date": "2026-12-06",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds"
+    },
+    {
+      "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
+      "date": "2026-12-06",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it"
+    },
+    {
+      "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "date": "2026-12-06",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"
+    },
+    {
+      "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+      "date": "2026-12-06",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+    }
+  ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "Flash floods injure at least five, displace dozens in Portugal\u2019s Azores",
+      "title": "Who is Ebba Busch, Sweden\u2019s new pro-Israel foreign minister?",
       "date": "2026-12-06",
-      "url": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister?traffic_source=rss"
     },
     {
-      "title": "Hegseth calls Fort Hood execution by firing squad \u2018justice\u2019",
+      "title": "France\u2019s Le Pen to meet Italy\u2019s Meloni with eyes on European alliance",
       "date": "2026-12-06",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss"
     },
     {
-      "title": "Israeli ultra-Orthodox leaders discuss Eisenkot\u2019s coalition proposal",
+      "title": "Premature births, deformities: The newborn victims of New Delhi\u2019s toxic air",
       "date": "2026-12-06",
-      "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss"
     },
     {
-      "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+      "title": "Lebanon\u2019s Aoun urges calm after days of pro-Hezbollah protests",
       "date": "2026-12-06",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss"
     },
     {
-      "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+      "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
       "date": "2026-12-06",
-      "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss"
     }
   ],
   "NBC News": [
+    {
+      "title": "Chuck Schumer says he will not seek re-election in 2028",
+      "date": "2026-12-06",
+      "url": "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058"
+    },
     {
       "title": "U.S. military executes Fort Hood gunman Nidal Hasan",
       "date": "2026-12-06",
       "url": "https://www.nbcnews.com/nightly-news/video/u-s-military-executes-fort-hood-gunman-nidal-hasan-274727493539"
     },
     {
-      "title": "CIA director: By end of month, Iran will have no more oil revenue",
+      "title": "Israel says it killed latest Hamas leader as deadline looms for push to oust Netanyahu",
       "date": "2026-12-06",
-      "url": "https://www.nbcnews.com/politics/national-security/cia-director-end-month-iran-will-no-oil-revenue-rcna613046"
-    },
-    {
-      "title": "CIA director: By end of month, Iran will have no more oil revenue",
-      "date": "2026-12-06",
-      "url": "https://www.nbcnews.com/politics/national-security/cia-director-end-month-iran-will-no-oil-revenue-rcna613046"
-    },
-    {
-      "title": "Defense Department officials told to film multiple angles of Fort Hood gunman\u2019s execution",
-      "date": "2026-12-06",
-      "url": "https://www.nbcnews.com/politics/national-security/soldiers-told-film-multiple-angles-fort-hood-gunmans-execution-rcna613027"
+      "url": "https://www.nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056"
     },
     {
       "title": "Dangerous tornado threat puts millions on alert",
       "date": "2026-12-06",
       "url": "https://www.nbcnews.com/nightly-news/video/dangerous-tornado-threat-puts-millions-on-alert-274723909817"
+    },
+    {
+      "title": "Chuck Schumer says he will not seek re-election in 2028",
+      "date": "2026-12-06",
+      "url": "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-06T01:00:37.756992"
+    "updated_at": "2026-12-06T09:00:37.724336"
   }
 }
