@@ -1,70 +1,106 @@
 {
   "BBC": [
     {
-      "title": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
+      "title": "Eritrean nationals blocked from visiting UK",
       "date": "2026-12-10",
-      "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Why this super El Ni\u00f1o is raising new questions about our changing climate",
+      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
       "date": "2026-12-10",
-      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Every pregnant woman in England to have named midwife in maternity overhaul",
+      "title": "Flu cases in hospital hit record high as NHS warns of tough winter",
       "date": "2026-12-10",
-      "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-      "date": "2026-12-10",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Apprentice star made 'millions' selling unproven treatment for illness and disease",
       "date": "2026-12-10",
       "url": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Every pregnant woman in England to have named midwifery team in maternity overhaul",
+      "date": "2026-12-10",
+      "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
+    {
+      "title": "Russia\u2019s jet-powered drones bring fear and darkness to Kyiv in absence of Patriot interceptors",
+      "date": "2026-12-10",
+      "url": "https://edition.cnn.com/2026/12/10/europe/ukraine-kyiv-russia-drones-strikes-intl"
+    },
+    {
+      "title": "How South Africa became a filmmaking heavyweight",
+      "date": "2026-12-10",
+      "url": "https://edition.cnn.com/world/south-africa-filmmaking-heavyweight-spc"
+    },
+    {
+      "title": "He\u2019s remained jailed in Japan despite an overturned conviction. His family in the US fears for his life",
+      "date": "2026-12-10",
+      "url": "https://edition.cnn.com/2026/11/25/asia/chris-payne-jailed-japan-overturned-conviction-hnk-dst"
+    },
     {
       "title": "Netanyahu\u2019s opponents prepare for crucial vote that will decide his fate",
       "date": "2026-12-10",
       "url": "https://edition.cnn.com/2026/12/09/middleeast/netanyahu-eisenkot-knesset-confidence-vote-latam-intl"
     },
     {
-      "title": "Colombian president says he was targeted in drone attack that killed one person",
+      "title": "China showcases swarm drones and networked warfare in challenge to US superiority in Asia",
       "date": "2026-12-10",
-      "url": "https://edition.cnn.com/2026/12/09/americas/colombia-president-drone-attack-latam-intl"
+      "url": "https://edition.cnn.com/2026/12/10/china/airshow-drones-tech-intl-hnk"
     }
   ],
-  "NPR": [],
+  "NPR": [
+    {
+      "title": "This California city already had a soda tax. Voters just agreed to double it",
+      "date": "2026-12-10",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it"
+    },
+    {
+      "title": "Morning news brief",
+      "date": "2026-12-10",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6064818/morning-news-brief"
+    },
+    {
+      "title": "What to know about Israel's new government",
+      "date": "2026-12-10",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
+    },
+    {
+      "title": "Napoleon's sword outlived his empire. Now it could fetch millions",
+      "date": "2026-12-10",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris"
+    }
+  ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+      "title": "Russia to deploy upgraded military \u2018assets\u2019 in Kaliningrad: Putin",
       "date": "2026-12-10",
-      "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss"
     },
     {
-      "title": "Iraq bans Grand Theft Auto VI over \u2018harmful\u2019 content",
+      "title": "Gadi Eisenkot\u2019s incoming Israeli cabinet: Who might be in it?",
       "date": "2026-12-10",
-      "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/10/gadi-eisenkots-incoming-israeli-cabinet-who-might-be-in-it?traffic_source=rss"
     },
     {
-      "title": "Nvidia cuts Jensen Huang\u2019s pay to $1, warns of \u2018material\u2019 penalties risk",
+      "title": "US confirms FBI\u2019s Patel made unannounced trip to Russia",
       "date": "2026-12-10",
-      "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss"
     },
     {
-      "title": "Ukraine, US and Europe weigh peace talks with Russia",
+      "title": "Hezbollah calls for day of protest against Lebanon\u2019s government",
       "date": "2026-12-10",
-      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss"
     },
     {
-      "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+      "title": "Nvidia cuts Jensen Huang\u2019s salary to $1: How will he get by?",
       "date": "2026-12-10",
-      "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss"
     }
   ],
   "NBC News": [
@@ -74,27 +110,27 @@
       "url": "https://www.nbcnews.com/nightly-news/video/montana-patient-has-six-figure-hospital-bill-reduced-to-zero-274990661855"
     },
     {
+      "title": "Eisenkot faces crucial vote to oust Netanyahu and form new Israeli government",
+      "date": "2026-12-10",
+      "url": "https://www.nbcnews.com/world/middle-east/prewrite-eisenkot-wins-key-vote-ensuring-will-israels-new-leader-bring-rcna612331"
+    },
+    {
       "title": "Fed raises interest rates despite pressure from President Trump",
       "date": "2026-12-10",
       "url": "https://www.nbcnews.com/nightly-news/video/fed-raises-interest-rates-despite-pressure-from-president-trump-274989125834"
     },
     {
-      "title": "Potential progress as federal government shutdown looms",
+      "title": "Putin boasts of nuclear might and Ukraine advances at annual press conference",
       "date": "2026-12-10",
-      "url": "https://www.nbcnews.com/nightly-news/video/potential-progress-as-federal-government-shutdown-looms-274991173869"
+      "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650"
     },
     {
-      "title": "A $54 lobster salad is \u2018flying off the shelves\u2019 at Beverly Hills hotspot after Nicky Hilton\u2019s nanny comments",
+      "title": "Boyfriend convicted in shooting death of  University of Wisconsin-Whitewater gymnast",
       "date": "2026-12-10",
-      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/nicky-hilton-viral-lobster-salad-nanny-comments-the-ivy-business-rcna613778"
-    },
-    {
-      "title": "Attack on Chinese nail salon owner in NYC was a hate crime, officials say",
-      "date": "2026-12-10",
-      "url": "https://www.nbcnews.com/news/us-news/attack-chinese-nail-salon-owner-nyc-was-hate-crime-mayor-says-rcna613776"
+      "url": "https://www.nbcnews.com/news/us-news/boyfriend-convicted-shooting-death-university-wisconsin-whitewater-gym-rcna613845"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-10T01:00:39.337349"
+    "updated_at": "2026-12-10T09:00:36.964801"
   }
 }
