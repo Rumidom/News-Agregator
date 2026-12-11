@@ -1,7 +1,22 @@
 {
   "BBC": [
     {
-      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "date": "2026-12-11",
+      "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
+      "date": "2026-12-11",
+      "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
+      "date": "2026-12-11",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
       "date": "2026-12-11",
       "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
     },
@@ -9,67 +24,88 @@
       "title": "Gadi Eisenkot is Israel's new PM \u2013 how could it change the country?",
       "date": "2026-12-11",
       "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
-      "date": "2026-12-11",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Professional footballers face 'double the risk' of motor neurone disease",
-      "date": "2026-12-11",
-      "url": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
-      "date": "2026-12-11",
-      "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
     {
-      "title": "Canada will create foreign spy service to gather intelligence on trade and diplomacy",
-      "date": "2026-12-11",
-      "url": "https://edition.cnn.com/2026/12/10/americas/canada-foreign-spy-service-intl-hnk"
-    },
-    {
-      "title": "Gadi Eisenkot is Israel\u2019s new leader. Here\u2019s what it means for the US and the world",
+      "title": "A first day in office for Israel\u2019s new prime minister \u2013 here are the challenges facing Gadi Eisenkot",
       "date": "2026-12-11",
       "url": "https://edition.cnn.com/2026/12/10/middleeast/gadi-eisenkot-israel-prime-minister-policies-gaza-world-intl"
     },
     {
-      "title": "Netanyahu is out of power. He\u2019s already planning a comeback",
+      "title": "Punch the lonely monkey, who captured hearts around the world, has died",
       "date": "2026-12-11",
-      "url": "https://edition.cnn.com/2026/12/10/middleeast/benjamin-netanyahu-whats-next-israel-intl"
+      "url": "https://edition.cnn.com/2026/12/11/asia/punch-the-monkey-dies-intl"
+    },
+    {
+      "title": "Passport details of Harry and Meghan, Sam Altman and other leading figures posted online in hack",
+      "date": "2026-12-11",
+      "url": "https://edition.cnn.com/2026/12/11/world/harry-meghan-passports-cyber-security-intl-hnk"
+    },
+    {
+      "title": "Russian nuclear plant blast killed scientists behind experimental military project, documents show",
+      "date": "2026-12-11",
+      "url": "https://edition.cnn.com/2026/12/11/world/russia-nuclear-research-explosion-intl"
+    },
+    {
+      "title": "Escaped killer tiger becomes India\u2019s latest internet sensation",
+      "date": "2026-12-11",
+      "url": "https://edition.cnn.com/2026/12/11/asia/india-tiger-zoo-search-internet-meme-intl-hnk"
     }
   ],
-  "NPR": [],
+  "NPR": [
+    {
+      "title": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
+      "date": "2026-12-11",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81"
+    },
+    {
+      "title": "Life-changing advice from NPR's most popular self-help stories of 2026",
+      "date": "2026-12-11",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6065514/life-changing-advice-npr-most-popular-self-help-stories-2026"
+    },
+    {
+      "title": "Can the lessons of 1929 help us avert another economic crisis?",
+      "date": "2026-12-11",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis"
+    },
+    {
+      "title": "Federal THC ban is a buzzkill for customers and businesses",
+      "date": "2026-12-11",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina"
+    },
+    {
+      "title": "Trump administration turns to AI to screen civil rights complaints",
+      "date": "2026-12-11",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence"
+    }
+  ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "Thai prime minister survives no-confidence vote",
+      "title": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
       "date": "2026-12-11",
-      "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss"
     },
     {
-      "title": "Netanyahu is out. So what\u2019s next for Palestinians?",
+      "title": "Sections of huge medieval church are unearthed in Sudan",
       "date": "2026-12-11",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss"
     },
     {
-      "title": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+      "title": "Iran\u2019s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
       "date": "2026-12-11",
-      "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss"
     },
     {
-      "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
+      "title": "In Gaza, I dream of tomatoes and baby clothes",
       "date": "2026-12-11",
-      "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss"
+      "url": "https://www.aljazeera.com/features/longform/2026/12/11/in-gaza-i-dream-of-tomatoes-and-baby-clothes?traffic_source=rss"
     },
     {
-      "title": "US lawmakers blast Nvidia CEO after classified hearing",
+      "title": "Russian strikes kill at least 16, target key infrastructure across Ukraine",
       "date": "2026-12-11",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss"
     }
   ],
   "NBC News": [
@@ -79,27 +115,27 @@
       "url": "https://www.nbcnews.com/nightly-news/video/netanyahu-voted-out-as-israel-s-prime-minister-275072069704"
     },
     {
-      "title": "Lawmakers not satisfied with Jensen Huang\u2019s answers after closed-door testimony",
+      "title": "Four dead after car blast and fire in central Kyiv, police say",
+      "date": "2026-12-11",
+      "url": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037"
+    },
+    {
+      "title": "\u2018Counterintelligence catastrophe\u2019: Jensen Huang criticized by lawmakers after latest testimony",
       "date": "2026-12-11",
       "url": "https://www.nbcnews.com/politics/congress/lawmakers-not-satisfied-jensen-huangs-answers-closed-door-testimony-rcna614005"
     },
     {
-      "title": "Singer-songwriter Don McLean dies at 81",
+      "title": "Four dead after car blast and fire in central Kyiv, police say",
       "date": "2026-12-11",
-      "url": "https://www.nbcnews.com/nightly-news/video/singer-songwriter-don-mclean-dies-at-81-275075141963"
+      "url": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037"
     },
     {
-      "title": "State unemployment sites hacked",
+      "title": "\u2018Grand Theft Auto VI\u2019 sweeps Game Awards with eight wins, including game of the year",
       "date": "2026-12-11",
-      "url": "https://www.nbcnews.com/nightly-news/video/state-unemployment-sites-hacked-275069509997"
-    },
-    {
-      "title": "Lawmakers not satisfied with Jensen Huang\u2019s answers after closed-door testimony",
-      "date": "2026-12-11",
-      "url": "https://www.nbcnews.com/politics/congress/lawmakers-not-satisfied-jensen-huangs-answers-closed-door-testimony-rcna614005"
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/grand-theft-auto-vi-sweeps-game-awards-rcna614018"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-11T01:00:38.354926"
+    "updated_at": "2026-12-11T09:00:38.101484"
   }
 }
