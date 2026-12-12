@@ -1,65 +1,96 @@
 {
   "BBC": [
     {
-      "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+      "title": "Moment blast rips through Serbia explosives factory",
       "date": "2026-12-12",
-      "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
+      "title": "Burnham insists 10-year-plan will show he can face up to decisions",
       "date": "2026-12-12",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Temperatures could reach 17C as exceptionally mild weather heads for the UK",
+      "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
       "date": "2026-12-12",
-      "url": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Ryanair reports data breach, affecting half a million passengers",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
       "date": "2026-12-12",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "title": "Sports presenter Mike Bushell leaving BBC after 37 years",
       "date": "2026-12-12",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
     {
-      "title": "Passport details of Harry and Meghan, Sam Altman and other leading figures posted online in hack",
+      "title": "Catalan separatist Carles Puigdemont returns to Spain after years of self-imposed exile",
       "date": "2026-12-12",
-      "url": "https://edition.cnn.com/2026/12/11/world/harry-meghan-passports-cyber-security-intl-hnk"
+      "url": "https://edition.cnn.com/2026/12/12/europe/spain-carl-puigdemont-catalan-separatist-intl"
+    },
+    {
+      "title": "Hundreds injured and others killed after massive blasts rip through Serbian explosives factory",
+      "date": "2026-12-12",
+      "url": "https://edition.cnn.com/2026/12/12/europe/explosion-serbia-explosives-manufacturer-intl-hnk"
+    },
+    {
+      "title": "Ukraine blames Russia after blast kills general in what appears to be one of the highest-profile assassinations of the war",
+      "date": "2026-12-12",
+      "url": "https://edition.cnn.com/2026/12/11/europe/ukraine-general-car-explosion-kyiv-intl"
+    },
+    {
+      "title": "Why you can\u2019t say no to a \u2018cup of tea\u2019 with a spy in China",
+      "date": "2026-12-12",
+      "url": "https://edition.cnn.com/2026/12/12/china/china-spying-ministry-state-security-nvidia-intl-hnk"
     }
   ],
-  "NPR": [],
+  "NPR": [
+    {
+      "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+      "date": "2026-12-12",
+      "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws"
+    },
+    {
+      "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+      "date": "2026-12-12",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude"
+    },
+    {
+      "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+      "date": "2026-12-12",
+      "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+    }
+  ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "Maryland declares State of Emergency over cyberattacks",
+      "title": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
       "date": "2026-12-12",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss"
     },
     {
-      "title": "Ryanair confirms data breach affecting 500,000 customers",
+      "title": "\u2018They\u2019re not fascists\u2019: Some welcome AfD win in Germany, amid disdain",
       "date": "2026-12-12",
-      "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss"
     },
     {
-      "title": "Harry, Meghan, Altman: What we know about the global passport data exposure",
+      "title": "Mourners pay tribute to Punch the lonely monkey in Japan",
       "date": "2026-12-12",
-      "url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss"
     },
     {
-      "title": "Eyewitness recounts surviving the Milwaukee mosque shooting",
+      "title": "David Alston, victim in US\u2019s Milwaukee shooting, remembered as \u2018true hero\u2019",
       "date": "2026-12-12",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss"
     },
     {
-      "title": "Police: Milwaukee shooting a \u2018targeted attack on Muslim community\u2019",
+      "title": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
       "date": "2026-12-12",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss"
     }
   ],
   "NBC News": [
@@ -69,17 +100,27 @@
       "url": "https://www.nbcnews.com/now/video/senate-passes-funding-bill-to-avoid-government-shutdown-275151941735"
     },
     {
-      "title": "\u2018Unusual\u2019 cyber activity causes states to take health insurance marketplaces offline",
+      "title": "Two runoffs in deep-red Louisiana districts cap off the 2026 elections",
       "date": "2026-12-12",
-      "url": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175"
+      "url": "https://www.nbcnews.com/politics/2026-election/two-runoffs-deep-red-louisiana-districts-cap-2026-elections-rcna613911"
     },
     {
-      "title": "What we know about the deadly Milwaukee Islamic Da\u2019wa Center shooting",
+      "title": "2028 elections take shape, and a potential breakthrough in treating long Covid: The news quiz",
       "date": "2026-12-12",
-      "url": "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164"
+      "url": "https://www.nbcnews.com/news/news-quiz/2028-election-long-covid-news-quiz-rcna613931"
+    },
+    {
+      "title": "Federal prosecutors seek life sentence for Luigi Mangione",
+      "date": "2026-12-12",
+      "url": "https://www.nbcnews.com/news/us-news/federal-prosecutors-life-sentence-luigi-mangione-unitedhealthcare-rcna614190"
+    },
+    {
+      "title": "The NFL\u2019s preseason Super Bowl favorite is playing for its playoff life",
+      "date": "2026-12-12",
+      "url": "https://www.nbcnews.com/sports/nfl/nfl-super-bowl-favorite-los-angeles-rams-postseason-rcna613825"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-12T01:00:36.824477"
+    "updated_at": "2026-12-12T09:00:37.241781"
   }
 }
