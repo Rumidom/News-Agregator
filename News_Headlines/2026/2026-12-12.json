@@ -1,41 +1,36 @@
 {
   "BBC": [
     {
-      "title": "Moment blast rips through Serbia explosives factory",
+      "title": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
       "date": "2026-12-12",
-      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Burnham insists 10-year-plan will show he can face up to decisions",
+      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
       "date": "2026-12-12",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
+      "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
       "date": "2026-12-12",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "title": "Lacey Turner forced to withdraw from Strictly after injury",
       "date": "2026-12-12",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Sports presenter Mike Bushell leaving BBC after 37 years",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
       "date": "2026-12-12",
-      "url": "https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
     {
-      "title": "Catalan separatist Carles Puigdemont returns to Spain after years of self-imposed exile",
+      "title": "In Israel\u2019s Hostages Square, a place of mourning becomes a site of celebration after new government sworn in",
       "date": "2026-12-12",
-      "url": "https://edition.cnn.com/2026/12/12/europe/spain-carl-puigdemont-catalan-separatist-intl"
-    },
-    {
-      "title": "Hundreds injured and others killed after massive blasts rip through Serbian explosives factory",
-      "date": "2026-12-12",
-      "url": "https://edition.cnn.com/2026/12/12/europe/explosion-serbia-explosives-manufacturer-intl-hnk"
+      "url": "https://edition.cnn.com/2026/12/12/middleeast/israel-hostages-square-eisenkot-celebrations-latam-intl"
     },
     {
       "title": "Ukraine blames Russia after blast kills general in what appears to be one of the highest-profile assassinations of the war",
@@ -43,66 +38,86 @@
       "url": "https://edition.cnn.com/2026/12/11/europe/ukraine-general-car-explosion-kyiv-intl"
     },
     {
-      "title": "Why you can\u2019t say no to a \u2018cup of tea\u2019 with a spy in China",
+      "title": "Belgian prime minister resigns, government collapses amid budget deadlock",
       "date": "2026-12-12",
-      "url": "https://edition.cnn.com/2026/12/12/china/china-spying-ministry-state-security-nvidia-intl-hnk"
+      "url": "https://edition.cnn.com/2026/12/12/europe/belgium-resigns-budget-deadlock-latam-intl"
+    },
+    {
+      "title": "\u2018As if an atomic bomb had hit\u2019: What we know about the blasts that destroyed a Serbian explosives factory",
+      "date": "2026-12-12",
+      "url": "https://edition.cnn.com/2026/12/12/europe/serbia-explosives-factory-intl"
     }
   ],
   "NPR": [
     {
-      "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+      "title": "How poetry can help you when you have a beauty emergency",
       "date": "2026-12-12",
-      "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws"
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency"
     },
     {
-      "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+      "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
       "date": "2026-12-12",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude"
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching"
     },
     {
-      "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+      "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
       "date": "2026-12-12",
-      "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks"
+    },
+    {
+      "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
+      "date": "2026-12-12",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
+    },
+    {
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "date": "2026-12-12",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
     }
   ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+      "title": "Trump condemns Milwaukee mosque shooting",
       "date": "2026-12-12",
-      "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss"
     },
     {
-      "title": "\u2018They\u2019re not fascists\u2019: Some welcome AfD win in Germany, amid disdain",
+      "title": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
       "date": "2026-12-12",
-      "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss"
     },
     {
-      "title": "Mourners pay tribute to Punch the lonely monkey in Japan",
+      "title": "Tens of thousands rally against far-right AfD across Germany",
       "date": "2026-12-12",
-      "url": "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss"
     },
     {
-      "title": "David Alston, victim in US\u2019s Milwaukee shooting, remembered as \u2018true hero\u2019",
+      "title": "Milwaukee Muslim leaders speak out after shooting: \u2018Faiths are in danger\u2019",
       "date": "2026-12-12",
-      "url": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss"
     },
     {
-      "title": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
+      "title": "Belgrade rallies to help victims of deadly factory explosions",
       "date": "2026-12-12",
-      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss"
     }
   ],
   "NBC News": [
     {
-      "title": "Senate passes funding bill to avoid government shutdown",
+      "title": "Congress avoids government shutdown",
       "date": "2026-12-12",
-      "url": "https://www.nbcnews.com/now/video/senate-passes-funding-bill-to-avoid-government-shutdown-275151941735"
+      "url": "https://www.today.com/video/congress-avoids-government-shutdown-275166277894"
     },
     {
-      "title": "Two runoffs in deep-red Louisiana districts cap off the 2026 elections",
+      "title": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
       "date": "2026-12-12",
-      "url": "https://www.nbcnews.com/politics/2026-election/two-runoffs-deep-red-louisiana-districts-cap-2026-elections-rcna613911"
+      "url": "https://www.nbcnews.com/nightly-news/video/at-least-11-dead-and-1-700-injured-in-massive-blasts-at-serbian-explosives-factory-275176005819"
+    },
+    {
+      "title": "Thousands march for chef who died after Brooklyn subway beating",
+      "date": "2026-12-12",
+      "url": "https://www.nbcnews.com/nightly-news/video/thousands-march-for-chef-who-died-after-brooklyn-subway-beating-275176005832"
     },
     {
       "title": "2028 elections take shape, and a potential breakthrough in treating long Covid: The news quiz",
@@ -110,17 +125,12 @@
       "url": "https://www.nbcnews.com/news/news-quiz/2028-election-long-covid-news-quiz-rcna613931"
     },
     {
-      "title": "Federal prosecutors seek life sentence for Luigi Mangione",
+      "title": "\u2018I could be Jacky\u2019: Thousands march for Liang Jie Cai, chef who died after Brooklyn subway beating",
       "date": "2026-12-12",
-      "url": "https://www.nbcnews.com/news/us-news/federal-prosecutors-life-sentence-luigi-mangione-unitedhealthcare-rcna614190"
-    },
-    {
-      "title": "The NFL\u2019s preseason Super Bowl favorite is playing for its playoff life",
-      "date": "2026-12-12",
-      "url": "https://www.nbcnews.com/sports/nfl/nfl-super-bowl-favorite-los-angeles-rams-postseason-rcna613825"
+      "url": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-12T09:00:37.241781"
+    "updated_at": "2026-12-12T21:00:59.302806"
   }
 }
