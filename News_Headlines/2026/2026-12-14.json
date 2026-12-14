@@ -1,70 +1,96 @@
 {
   "BBC": [
     {
-      "title": "Burnham will call out Putin if he joins G20 via video",
+      "title": "Woman raped by strangers after husband drugged her tells BBC it could happen to anyone",
+      "date": "2026-12-14",
+      "url": "https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Watch Joanne Young in BBC interview: 'I could have died'",
+      "date": "2026-12-14",
+      "url": "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Burnham says he will call out Putin if he joins G20 via video",
       "date": "2026-12-14",
       "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Survivors to address grooming gangs inquiry as public hearings begin",
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
       "date": "2026-12-14",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "MPs urge home secretary to 'urgently review' Prince Harry's family security",
       "date": "2026-12-14",
       "url": "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "What a \u00a3100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
-      "date": "2026-12-14",
-      "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Temperatures could touch 17C in unseasonably mild spell",
-      "date": "2026-12-14",
-      "url": "https://www.bbc.co.uk/weather/articles/c95y145ee7lvo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
     {
-      "title": "A popular Japanese princess will never be empress. Her supporters are angry",
+      "title": "Scores killed by earthquake in China, dozens trapped in freezing conditions",
       "date": "2026-12-14",
-      "url": "https://edition.cnn.com/2026/12/13/asia/japan-princess-succession-protest-intl-hnk"
+      "url": "https://edition.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk"
     },
     {
-      "title": "Former Canadian Prime Minister Paul Martin dies at 88",
+      "title": "Israel\u2019s new government establishes inquiry into October 7 failures after three years of Netanyahu refusal",
       "date": "2026-12-14",
-      "url": "https://edition.cnn.com/2026/12/13/americas/paul-martin-canada-obit-intl-hnk"
+      "url": "https://edition.cnn.com/2026/12/14/middleeast/eisenkot-establishes-commission-october-7-intl"
+    },
+    {
+      "title": "An American scientist went to China for his mom\u2019s birthday and never came back. His wife is counting on Trump to free him",
+      "date": "2026-12-14",
+      "url": "https://edition.cnn.com/2026/12/14/china/us-scientist-youlin-chen-detained-china-trump-xi-intl-hnk"
+    },
+    {
+      "title": "11-day-old baby dies from cold in Gaza as winter storms flood tents and shelters",
+      "date": "2026-12-14",
+      "url": "https://edition.cnn.com/2026/12/11/middleeast/newborn-baby-dies-hypothermia-gaza-israel-intl"
     }
   ],
-  "NPR": [],
+  "NPR": [
+    {
+      "title": "Meat grown from animal cells is showing up on menus. What is it?",
+      "date": "2026-12-14",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells"
+    },
+    {
+      "title": "Morning News Brief",
+      "date": "2026-12-14",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6071913/morning-news-brief"
+    },
+    {
+      "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
+      "date": "2026-12-14",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+    }
+  ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "Earthquake in northwest China kills at least 39",
+      "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
       "date": "2026-12-14",
-      "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss"
     },
     {
-      "title": "New dawn for Italian football after under-17 World Cup win",
+      "title": "Six killed in military helicopter crash in Indonesia",
       "date": "2026-12-14",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss"
     },
     {
-      "title": "Forty Indian coal miners feared trapped after mine explosion",
+      "title": "Fred Vasseur resigns as Ferrari Formula One team principal",
       "date": "2026-12-14",
-      "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss"
+      "url": "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal?traffic_source=rss"
     },
     {
-      "title": "Israeli teens confronted after spitting at Armenian monastery",
+      "title": "Why has Iran struck Kuwait\u2019s airbase again?",
       "date": "2026-12-14",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss"
     },
     {
-      "title": "Le Pen\u2019s curious far-right campaign in France\u2019s far-flung Mayotte",
+      "title": "Engineers struggle to rebuild hospitals damaged in Israel\u2019s war on Gaza",
       "date": "2026-12-14",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/le-pens-curious-far-right-campaign-in-frances-far-flung-mayotte?traffic_source=rss"
+      "url": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza?traffic_source=rss"
     }
   ],
   "NBC News": [
@@ -72,9 +98,29 @@
       "title": "Jake Reiner speaks out 1 year after Rob and Michele Reiner\u2019s deaths",
       "date": "2026-12-14",
       "url": "https://www.nbcnews.com/nightly-news/video/jake-reiner-speaks-out-1-year-after-rob-and-michele-reiner-s-deaths-275213381553"
+    },
+    {
+      "title": "NFL Week 14 featured the season\u2019s wildest touchdown and another Broncos comeback",
+      "date": "2026-12-14",
+      "url": "https://www.nbcnews.com/sports/nfl/nfl-week-14-featured-seasons-wildest-touchdown-another-broncos-comebac-rcna614437"
+    },
+    {
+      "title": "Trump urges respect for Putin as Russian leader\u2019s virtual return to G20 fuels tensions",
+      "date": "2026-12-14",
+      "url": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467"
+    },
+    {
+      "title": "NFL Week 14 featured the season\u2019s wildest touchdown and another Broncos comeback",
+      "date": "2026-12-14",
+      "url": "https://www.nbcnews.com/sports/nfl/nfl-week-14-featured-seasons-wildest-touchdown-another-broncos-comebac-rcna614437"
+    },
+    {
+      "title": "The Bills\u2019 game, and season, was in trouble. Then came Josh Allen\u2019s comeback.",
+      "date": "2026-12-14",
+      "url": "https://www.nbcnews.com/sports/nfl/buffalo-bills-josh-allen-green-bay-packers-nfl-result-rcna614444"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-14T01:00:39.195049"
+    "updated_at": "2026-12-14T09:00:37.534068"
   }
 }
