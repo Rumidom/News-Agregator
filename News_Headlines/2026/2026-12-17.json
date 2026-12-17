@@ -1,70 +1,106 @@
 {
   "BBC": [
     {
-      "title": "2026 will be warmest year ever for UK, Met Office says",
+      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
       "date": "2026-12-17",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "title": "Killer who kept woman's body in freezer jailed for at least 35 years",
       "date": "2026-12-17",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2x87ly7po?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Britain's tap water is overwhelmingly safe. So why are some people worried?",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
       "date": "2026-12-17",
-      "url": "https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "title": "TikTok fined \u20ac1.9bn and told to stop 'addictive features'",
       "date": "2026-12-17",
-      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
     {
-      "title": "Little clarity on whether China and US will cooperate on AI \u2018guardrails\u2019 following Trump and Xi\u2019s dinner",
+      "title": "Following the Netanyahu era, Israel\u2019s new government is hoping to reset its global image. Will it work?",
       "date": "2026-12-17",
-      "url": "https://edition.cnn.com/2026/12/16/asia/china-xi-trump-ai-chips-intl"
+      "url": "https://edition.cnn.com/2026/12/17/middleeast/israel-gadi-eisenkot-government-foreign-relations-intl"
     },
     {
-      "title": "Witkoff and Kushner witness major prisoner swap between Russia and Ukraine",
+      "title": "\u2018$1.7 million on a single phone call\u2019: Inside the global scam call empire in Ukraine",
       "date": "2026-12-17",
-      "url": "https://edition.cnn.com/2026/12/15/europe/russia-ukraine-prisoner-swap-intl"
+      "url": "https://edition.cnn.com/2026/12/17/europe/ukraine-scam-call-centre-intl-vis"
     },
     {
-      "title": "Trump is proposing a military aircraft sale to Libya. Russian troops on the ground raise red flags, congressional sources say",
+      "title": "Philippine Vice President Sara Duterte is impeached and barred from running for president",
       "date": "2026-12-17",
-      "url": "https://edition.cnn.com/2026/12/16/africa/us-military-equipment-sale-libya-intl-invs"
+      "url": "https://edition.cnn.com/2026/12/17/asia/philippines-sara-duterte-impeached-intl-hnk"
+    },
+    {
+      "title": "Anthrax-infected hippo meat kills 5 people in Kenya",
+      "date": "2026-12-17",
+      "url": "https://edition.cnn.com/2026/12/17/africa/hippo-anthrax-meat-kenya-scli-intl"
+    },
+    {
+      "title": "Why did Luanda Bay turn turquoise? An Angolan environmentalist searches for answers",
+      "date": "2026-12-17",
+      "url": "https://edition.cnn.com/world/africa/luanda-bay-turquoise-angolan-environmentalist-erica-tavares-spc"
     }
   ],
-  "NPR": [],
+  "NPR": [
+    {
+      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+      "date": "2026-12-17",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+    },
+    {
+      "title": "'Walking soccer' keeps athletes on the field into old age",
+      "date": "2026-12-17",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging"
+    },
+    {
+      "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
+      "date": "2026-12-17",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
+    },
+    {
+      "title": "How the head of the federal prison system is trying to fix a staffing crisis",
+      "date": "2026-12-17",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director"
+    },
+    {
+      "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+      "date": "2026-12-17",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai"
+    }
+  ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "India and EU sign trade deal covering 2 billion people",
+      "title": "Oscars shortlists film \u2018tribute\u2019 to Hind Rajab, all Gaza\u2019s children",
       "date": "2026-12-17",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss"
     },
     {
-      "title": "BBC to be funded by all UK households under reduced TV licence fee",
+      "title": "Police search Spain\u2019s Vox party offices as part of EU probe into fraud",
       "date": "2026-12-17",
-      "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss"
     },
     {
-      "title": "Venezuelan shot by ICE sentenced to time served, faces deportation",
+      "title": "DR Congo hits back over Belgian probe into President Tshisekedi\u2019s family",
       "date": "2026-12-17",
-      "url": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss"
     },
     {
-      "title": "France\u2019s top court rejects Marine Le Pen\u2019s graft case challenge",
+      "title": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
       "date": "2026-12-17",
-      "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss"
     },
     {
-      "title": "Far-right Tommy Robinson avoids jail for harassing journalists",
+      "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
       "date": "2026-12-17",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss"
     }
   ],
   "NBC News": [
@@ -82,9 +118,14 @@
       "title": "Lutnick to face tough questions as Nvidia scandal threatens Trump\u2019s second-term",
       "date": "2026-12-17",
       "url": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008"
+    },
+    {
+      "title": "Push to ban lawmakers and president from buying stocks stalls in Senate",
+      "date": "2026-12-17",
+      "url": "https://www.nbcnews.com/politics/congress/push-ban-lawmakers-president-buying-stocks-stalls-senate-rcna614958"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-17T01:00:38.627920"
+    "updated_at": "2026-12-17T09:00:38.519120"
   }
 }
