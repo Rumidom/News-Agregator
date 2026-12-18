@@ -1,131 +1,136 @@
 {
   "BBC": [
     {
-      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
       "date": "2026-12-17",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Killer who kept woman's body in freezer jailed for at least 35 years",
+      "title": "What's in the prime minister's plan?",
       "date": "2026-12-17",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2x87ly7po?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
       "date": "2026-12-17",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "TikTok fined \u20ac1.9bn and told to stop 'addictive features'",
+      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
       "date": "2026-12-17",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
+    {
+      "title": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks",
+      "date": "2026-12-17",
+      "url": "https://edition.cnn.com/2026/12/17/americas/canada-digital-disruption-checklist-ai-cyberattacks-latam-intl"
+    },
+    {
+      "title": "Israeli defense minister orders crackdown on extremist settlers in West Bank",
+      "date": "2026-12-17",
+      "url": "https://edition.cnn.com/2026/12/17/middleeast/israel-crackdown-extremist-settlers-west-bank-latam-intl"
+    },
+    {
+      "title": "Britain\u2019s medieval House of Lords to be replaced with an elected senate \u2013 but King Charles has some questions",
+      "date": "2026-12-17",
+      "url": "https://edition.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl"
+    },
     {
       "title": "Following the Netanyahu era, Israel\u2019s new government is hoping to reset its global image. Will it work?",
       "date": "2026-12-17",
       "url": "https://edition.cnn.com/2026/12/17/middleeast/israel-gadi-eisenkot-government-foreign-relations-intl"
     },
     {
-      "title": "\u2018$1.7 million on a single phone call\u2019: Inside the global scam call empire in Ukraine",
+      "title": "EU sanctions Russian businessman who helped fund Trump Jr.\u2019s wedding celebration",
       "date": "2026-12-17",
-      "url": "https://edition.cnn.com/2026/12/17/europe/ukraine-scam-call-centre-intl-vis"
-    },
-    {
-      "title": "Philippine Vice President Sara Duterte is impeached and barred from running for president",
-      "date": "2026-12-17",
-      "url": "https://edition.cnn.com/2026/12/17/asia/philippines-sara-duterte-impeached-intl-hnk"
-    },
-    {
-      "title": "Anthrax-infected hippo meat kills 5 people in Kenya",
-      "date": "2026-12-17",
-      "url": "https://edition.cnn.com/2026/12/17/africa/hippo-anthrax-meat-kenya-scli-intl"
-    },
-    {
-      "title": "Why did Luanda Bay turn turquoise? An Angolan environmentalist searches for answers",
-      "date": "2026-12-17",
-      "url": "https://edition.cnn.com/world/africa/luanda-bay-turquoise-angolan-environmentalist-erica-tavares-spc"
+      "url": "https://edition.cnn.com/2026/12/17/europe/russian-businessman-trump-jr-wedding-eu-sanctions-intl"
     }
   ],
   "NPR": [
     {
-      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
       "date": "2026-12-17",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+      "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
     },
     {
-      "title": "'Walking soccer' keeps athletes on the field into old age",
+      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
       "date": "2026-12-17",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging"
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
     },
     {
-      "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
+      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
       "date": "2026-12-17",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
     },
     {
-      "title": "How the head of the federal prison system is trying to fix a staffing crisis",
+      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
       "date": "2026-12-17",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director"
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows"
     },
     {
-      "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+      "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
       "date": "2026-12-17",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai"
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher"
     }
   ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "Oscars shortlists film \u2018tribute\u2019 to Hind Rajab, all Gaza\u2019s children",
+      "title": "Canada\u2019s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
       "date": "2026-12-17",
-      "url": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss"
     },
     {
-      "title": "Police search Spain\u2019s Vox party offices as part of EU probe into fraud",
+      "title": "Tunisians march against Saied on Arab Spring\u2019s 16th anniversary",
       "date": "2026-12-17",
-      "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss"
     },
     {
-      "title": "DR Congo hits back over Belgian probe into President Tshisekedi\u2019s family",
+      "title": "Al Jazeera film on Hind Rajab\u2019s killing makes Oscars shortlist",
       "date": "2026-12-17",
-      "url": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss"
     },
     {
-      "title": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
+      "title": "Trump blasts Congress for overriding his Epstein files bill",
       "date": "2026-12-17",
-      "url": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss"
     },
     {
-      "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
+      "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
       "date": "2026-12-17",
-      "url": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss"
+      "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss"
     }
   ],
   "NBC News": [
     {
-      "title": "Lutnick to face tough questions as Nvidia scandal threatens Trump\u2019s second-term",
+      "title": "Senate and House override Trump's veto of Epstein files bill",
       "date": "2026-12-17",
-      "url": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008"
+      "url": "https://www.nbcnews.com/video/senate-and-house-override-trump-s-veto-of-epstein-files-bill-275463237714"
     },
     {
-      "title": "Push to ban lawmakers and president from buying stocks stalls in Senate",
+      "title": "What senators learned from Lutnick's testimony on Nvidia AI chip exports",
       "date": "2026-12-17",
-      "url": "https://www.nbcnews.com/politics/congress/push-ban-lawmakers-president-buying-stocks-stalls-senate-rcna614958"
+      "url": "https://www.nbcnews.com/video/what-senators-learned-from-lutnick-s-testimony-on-nvidia-ai-chip-exports-275454021816"
     },
     {
-      "title": "Lutnick to face tough questions as Nvidia scandal threatens Trump\u2019s second-term",
+      "title": "Judge releases 15-year-old girl charged in relation to NYC subway attack",
       "date": "2026-12-17",
-      "url": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008"
+      "url": "https://www.nbcnews.com/video/judge-releases-15-year-old-girl-charged-in-relation-to-nyc-subway-attack-275484741854"
     },
     {
-      "title": "Push to ban lawmakers and president from buying stocks stalls in Senate",
+      "title": "5 charged in massive scheme to sell access to U.S. national security clearances",
       "date": "2026-12-17",
-      "url": "https://www.nbcnews.com/politics/congress/push-ban-lawmakers-president-buying-stocks-stalls-senate-rcna614958"
+      "url": "https://www.nbcnews.com/politics/justice-department/5-charged-massive-scheme-sell-access-us-national-security-clearances-rcna615145"
+    },
+    {
+      "title": "FDA approves new weekly weight loss drug produced by Novo Nordisk",
+      "date": "2026-12-17",
+      "url": "https://www.nbcnews.com/video/fda-approves-new-weekly-weight-loss-drug-produced-by-novo-nordisk-275487301789"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-17T09:00:38.519120"
+    "updated_at": "2026-12-17T21:00:39.431122"
   }
 }
