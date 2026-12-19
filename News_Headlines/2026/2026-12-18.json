@@ -1,27 +1,47 @@
 {
   "BBC": [
     {
-      "title": "Palace statement was 'reasonable', Burnham says",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
       "date": "2026-12-18",
-      "url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
       "date": "2026-12-18",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+      "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
       "date": "2026-12-18",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
       "date": "2026-12-18",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
+      "date": "2026-12-18",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
+    {
+      "title": "Former priest who presented sexual abuse as \u2018ordained by God\u2019 sentenced for rape in the UK",
+      "date": "2026-12-18",
+      "url": "https://edition.cnn.com/2026/12/18/uk/chris-brain-priest-sentenced-sexual-abuse-rape-intl"
+    },
+    {
+      "title": "UK PM\u2019s plan to scrap the House of Lords faces unusual palace response. What comes next?",
+      "date": "2026-12-18",
+      "url": "https://edition.cnn.com/2026/12/18/uk/house-of-lords-andy-burnham-palace-king-charles-response-intl"
+    },
+    {
+      "title": "Girl wearing \u2018Hope\u2019 t-shirt among 15 killed after dinghy hits rocks near migrant hub Lampedusa",
+      "date": "2026-12-18",
+      "url": "https://edition.cnn.com/2026/12/18/europe/lampedusa-migrants-children-dead-intl"
+    },
     {
       "title": "High-strength \u2018Cali weed\u2019 is flooding into Europe",
       "date": "2026-12-18",
@@ -31,106 +51,91 @@
       "title": "Britain\u2019s medieval House of Lords to be replaced with an elected senate \u2013 but King Charles has some questions",
       "date": "2026-12-18",
       "url": "https://edition.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl"
-    },
-    {
-      "title": "Australian antisemitism inquiry finds no intelligence failures before Bondi massacre",
-      "date": "2026-12-18",
-      "url": "https://edition.cnn.com/2026/12/17/australia/australia-antisemitism-report-bondi-intl-hnk"
-    },
-    {
-      "title": "Philippine Vice President Sara Duterte is impeached and barred from running for president",
-      "date": "2026-12-18",
-      "url": "https://edition.cnn.com/2026/12/17/asia/philippines-sara-duterte-impeached-intl-hnk"
-    },
-    {
-      "title": "ICC unseals warrants for former Venezuelan military officials in crimes against humanity probe tied to Maduro",
-      "date": "2026-12-18",
-      "url": "https://edition.cnn.com/2026/12/17/americas/venezuela-icc-crimes-against-humanity-warrants-intl-hnk"
     }
   ],
   "NPR": [
     {
-      "title": "Secretary-General Ant\u00f3nio Guterres bids farewell to the U.N. 'deeply troubled'",
+      "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
       "date": "2026-12-18",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres"
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
     },
     {
-      "title": "Lobster salads, famous Justins and a bucket \u2014 it's 2026's last news quiz!",
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
       "date": "2026-12-18",
-      "url": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket"
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
     },
     {
-      "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
       "date": "2026-12-18",
-      "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026"
+      "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
     },
     {
-      "title": "Washington ditched a plan to teach kids to read. New research suggests it was working",
+      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
       "date": "2026-12-18",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy"
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override"
     },
     {
-      "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
       "date": "2026-12-18",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas"
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk"
     }
   ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
+      "title": "Drones hit three ships off Romania, leaving one captain missing",
       "date": "2026-12-18",
-      "url": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
     },
     {
-      "title": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
+      "title": "Mourners honour Brooklyn subway station assault victim \u201cJacky\u201d",
       "date": "2026-12-18",
-      "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss"
     },
     {
-      "title": "Photos: Qatar marks National Day with patriotic pride and public events",
+      "title": "Cuba\u2019s GDP collapses, US imposes new sanctions: What we know",
       "date": "2026-12-18",
-      "url": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss"
     },
     {
-      "title": "1-month-old baby dies from extreme cold in Gaza",
+      "title": "How UNESCO\u2019s intangible heritage list became a political flashpoint",
       "date": "2026-12-18",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss"
+      "url": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss"
     },
     {
-      "title": "Iraqi forces take control of former Kataib Hezbollah stronghold",
+      "title": "US government to extend Trump tariff refunds to small importers",
       "date": "2026-12-18",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss"
+      "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss"
     }
   ],
   "NBC News": [
     {
-      "title": "Congress overrides Trump\u2019s veto of Epstein files bill",
+      "title": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO Brian Thompson",
       "date": "2026-12-18",
-      "url": "https://www.nbcnews.com/nightly-news/video/congress-overrides-trump-s-veto-of-epstein-files-bill-275497029511"
+      "url": "https://www.nbcnews.com/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-brian-thompson-275545669585"
     },
     {
-      "title": "Commerce Secretary Howard Lutnick grilled over NVIDIA chip smuggling",
+      "title": "Mayor Mamdani and Gov. Hochul pay tribute to Liang 'Jacky' Jie Cai",
       "date": "2026-12-18",
-      "url": "https://www.nbcnews.com/nightly-news/video/commerce-secretary-howard-lutnick-grilled-over-nvidia-chip-smuggling-275490373600"
+      "url": "https://www.nbcnews.com/video/mayor-mamdani-and-gov-hochul-pay-tribute-to-liang-jacky-jie-cai-275527237619"
     },
     {
-      "title": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
+      "title": "Soldier who bet on Maduro\u2019s capture is found guilty of wire fraud, acquitted of other charges",
       "date": "2026-12-18",
-      "url": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281"
+      "url": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171"
     },
     {
-      "title": "Justin Timberlake says he experienced abuse as a toddler",
+      "title": "NBC News Exclusive: How the CIA missed years of fraud and lies by a former top official",
       "date": "2026-12-18",
-      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/justin-timberlake-says-experienced-abuse-toddler-rcna615282"
+      "url": "https://www.nbcnews.com/meet-the-press/video/nbc-news-exclusive-how-the-cia-missed-years-of-fraud-and-lies-by-a-former-top-official-275546181766"
     },
     {
-      "title": "Wheelchair users face months of delays when seeking repairs",
+      "title": "Luigi Mangione went off script in court and said \u2018evil line of reasoning\u2019 led him to kill insurance exec",
       "date": "2026-12-18",
-      "url": "https://www.nbcnews.com/nightly-news/video/wheelchair-users-face-months-of-delays-when-seeking-repairs-275490373795"
+      "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-went-script-court-said-evil-line-reasoning-led-kill-ins-rcna615432"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-18T09:00:41.402099"
+    "updated_at": "2026-12-18T21:00:34.984597"
   }
 }
