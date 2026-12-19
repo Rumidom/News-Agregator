@@ -6,9 +6,9 @@
       "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Emotional testimony and an apology: Inside Luigi Mangione\u2019s sentencing",
+      "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
       "date": "2026-12-19",
-      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
@@ -16,44 +16,76 @@
       "url": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "title": "Three dead in house fire in Londonderry",
       "date": "2026-12-19",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "The best albums and songs of 2026",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
       "date": "2026-12-19",
-      "url": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
     }
   ],
-  "CNN": [],
-  "NPR": [],
+  "CNN": [
+    {
+      "title": "UK PM\u2019s plan to scrap the House of Lords faces unusual palace response. What comes next?",
+      "date": "2026-12-19",
+      "url": "https://edition.cnn.com/2026/12/18/uk/house-of-lords-andy-burnham-palace-king-charles-response-intl"
+    },
+    {
+      "title": "Eileen Gu was already walking an impossible tightrope. Now she\u2019s fallen out of favor over Jacky Liang\u2019s death",
+      "date": "2026-12-19",
+      "url": "https://edition.cnn.com/2026/12/19/china/eileen-gu-controversy-jacky-liang-death-intl-hnk"
+    },
+    {
+      "title": "Vulnerable Ukrainian children have become prey for those seeking child sex abuse material",
+      "date": "2026-12-19",
+      "url": "https://edition.cnn.com/2026/12/19/europe/ukraine-child-sexual-abuse-russia-war-intl"
+    }
+  ],
+  "NPR": [
+    {
+      "title": "High fuel costs are eating into city budgets, which has a domino effect",
+      "date": "2026-12-19",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities"
+    },
+    {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "date": "2026-12-19",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+    },
+    {
+      "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+      "date": "2026-12-19",
+      "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed"
+    }
+  ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
+      "title": "Why is the world fighting over AI chips?",
       "date": "2026-12-19",
-      "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss"
+      "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss"
     },
     {
-      "title": "Bolivian teachers clash with police at rally against education reforms",
+      "title": "UNIFIL\u2019s 48 years in Lebanon: A history of the UN\u2019s deadliest mission",
       "date": "2026-12-19",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss"
     },
     {
-      "title": "Secret burial sites found in Mexico amid outcry over missing",
+      "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
       "date": "2026-12-19",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss"
     },
     {
-      "title": "Philippines\u2019 ex-VP Duterte accepts removal, asks followers not to protest",
+      "title": "What is the scale of Israel\u2019s \u2018operation\u2019 in the occupied West Bank?",
       "date": "2026-12-19",
-      "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss"
     },
     {
-      "title": "Belgian inmates stage prison break worthy of cinema",
+      "title": "Proposed $7bn US weapons deal for Israel: What we know",
       "date": "2026-12-19",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss"
     }
   ],
   "NBC News": [
@@ -63,27 +95,27 @@
       "url": "https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863"
     },
     {
-      "title": "Judge orders Trump administration to reinstate grants in blue states",
-      "date": "2026-12-19",
-      "url": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437"
-    },
-    {
       "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
       "date": "2026-12-19",
       "url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421"
     },
     {
-      "title": "Judge orders Trump administration to reinstate grants in blue states",
+      "title": "A massive rebuke to Trump, and MacKenzie Scott\u2019s mega donation: The news quiz",
       "date": "2026-12-19",
-      "url": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437"
+      "url": "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228"
     },
     {
-      "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
+      "title": "How Trump voters and low-propensity voters turned out for Democrats in deep red states",
       "date": "2026-12-19",
-      "url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421"
+      "url": "https://www.nbcnews.com/meet-the-press/video/how-trump-voters-and-low-propensity-voters-turned-out-for-democrats-in-deep-red-states-275586629554"
+    },
+    {
+      "title": "Judge orders Trump administration to reinstate grants in blue state",
+      "date": "2026-12-19",
+      "url": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-19T01:00:37.089118"
+    "updated_at": "2026-12-19T09:00:37.942356"
   }
 }
