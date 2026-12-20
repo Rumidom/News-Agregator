@@ -1,49 +1,74 @@
 {
   "BBC": [
     {
-      "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+      "title": "Briefings against King over Lords plan must stop, says No 10",
       "date": "2026-12-19",
-      "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "date": "2026-12-19",
-      "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "date": "2026-12-19",
-      "url": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Three dead in house fire in Londonderry",
+      "title": "Strictly Come Dancing crowns its latest winner",
       "date": "2026-12-19",
-      "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "title": "King's Christmas message to come from Highgrove for first time",
       "date": "2026-12-19",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
     {
+      "title": "Out of office, Netanyahu takes the campaign against Eisenkot\u2019s new government to the streets",
+      "date": "2026-12-19",
+      "url": "https://edition.cnn.com/2026/12/19/middleeast/netanyahu-supporter-protest-israel-latam-intl"
+    },
+    {
+      "title": "Bans and heavy police presence appear to stifle turnout in latest wave of French protests",
+      "date": "2026-12-19",
+      "url": "https://edition.cnn.com/2026/12/19/europe/france-protests-holiday-intl"
+    },
+    {
+      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+      "date": "2026-12-19",
+      "url": "https://edition.cnn.com/2026/12/19/middleeast/syria-nepal-israel-investigation-intl"
+    },
+    {
+      "title": "Girl wearing \u2018Hope\u2019 t-shirt among 19 killed after dinghy hits rocks near migrant hub Lampedusa",
+      "date": "2026-12-19",
+      "url": "https://edition.cnn.com/2026/12/18/europe/lampedusa-migrants-children-dead-intl"
+    },
+    {
       "title": "UK PM\u2019s plan to scrap the House of Lords faces unusual palace response. What comes next?",
       "date": "2026-12-19",
       "url": "https://edition.cnn.com/2026/12/18/uk/house-of-lords-andy-burnham-palace-king-charles-response-intl"
-    },
-    {
-      "title": "Eileen Gu was already walking an impossible tightrope. Now she\u2019s fallen out of favor over Jacky Liang\u2019s death",
-      "date": "2026-12-19",
-      "url": "https://edition.cnn.com/2026/12/19/china/eileen-gu-controversy-jacky-liang-death-intl-hnk"
-    },
-    {
-      "title": "Vulnerable Ukrainian children have become prey for those seeking child sex abuse material",
-      "date": "2026-12-19",
-      "url": "https://edition.cnn.com/2026/12/19/europe/ukraine-child-sexual-abuse-russia-war-intl"
     }
   ],
   "NPR": [
+    {
+      "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+      "date": "2026-12-19",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast"
+    },
+    {
+      "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+      "date": "2026-12-19",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat"
+    },
+    {
+      "title": "As in-laws take their property, these widows have no time to mourn",
+      "date": "2026-12-19",
+      "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya"
+    },
     {
       "title": "High fuel costs are eating into city budgets, which has a domino effect",
       "date": "2026-12-19",
@@ -53,51 +78,46 @@
       "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
       "date": "2026-12-19",
       "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
-    },
-    {
-      "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
-      "date": "2026-12-19",
-      "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed"
     }
   ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "Why is the world fighting over AI chips?",
+      "title": "UN set for caretaker leader: Here\u2019s what we know",
       "date": "2026-12-19",
-      "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss"
     },
     {
-      "title": "UNIFIL\u2019s 48 years in Lebanon: A history of the UN\u2019s deadliest mission",
+      "title": "Arsenal vs Manchester United: Premier League \u2013 teams, prediction, lineups",
       "date": "2026-12-19",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss"
+      "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss"
     },
     {
-      "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
       "date": "2026-12-19",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss"
     },
     {
-      "title": "What is the scale of Israel\u2019s \u2018operation\u2019 in the occupied West Bank?",
+      "title": "Police fire tear gas as anti-government protests sweep France",
       "date": "2026-12-19",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss"
     },
     {
-      "title": "Proposed $7bn US weapons deal for Israel: What we know",
+      "title": "Three survivors rescued after US boat strike in Pacific",
       "date": "2026-12-19",
-      "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss"
     }
   ],
   "NBC News": [
     {
-      "title": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+      "title": "Vance urges conservatives to \u2018keep the faith\u2019 while facing boos in Phoenix speech",
       "date": "2026-12-19",
-      "url": "https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863"
+      "url": "https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506"
     },
     {
-      "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
+      "title": "\u2018Afraid to drink\u2019: Immigrant families detained in Dilley sue CoreCivic over water costs",
       "date": "2026-12-19",
-      "url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421"
+      "url": "https://www.nbcnews.com/news/us-news/afraid-drink-immigrant-families-detained-dilley-sue-corecivic-water-co-rcna615168"
     },
     {
       "title": "A massive rebuke to Trump, and MacKenzie Scott\u2019s mega donation: The news quiz",
@@ -105,17 +125,17 @@
       "url": "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228"
     },
     {
-      "title": "How Trump voters and low-propensity voters turned out for Democrats in deep red states",
+      "title": "Vance urges conservatives to \u2018keep the faith\u2019 while facing boos in Phoenix speech",
       "date": "2026-12-19",
-      "url": "https://www.nbcnews.com/meet-the-press/video/how-trump-voters-and-low-propensity-voters-turned-out-for-democrats-in-deep-red-states-275586629554"
+      "url": "https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506"
     },
     {
-      "title": "Judge orders Trump administration to reinstate grants in blue state",
+      "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
       "date": "2026-12-19",
-      "url": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437"
+      "url": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-19T09:00:37.942356"
+    "updated_at": "2026-12-19T21:00:35.126704"
   }
 }
