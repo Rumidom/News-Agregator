@@ -1,74 +1,141 @@
 {
   "BBC": [
     {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "title": "Sixth man jailed for sexual abuse of Joanne Young",
       "date": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+      "title": "Cases like Joanne Young 'more common than previously thought', rape charity says",
       "date": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+      "title": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
       "date": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
       "date": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Why I'm choosing to spend Christmas alone",
+      "title": "PM says smartphones for young children like giving them cigarettes",
       "date": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss"
     }
   ],
-  "CNN": [],
-  "NPR": [],
+  "CNN": [
+    {
+      "title": "US military conducting training near Cuba, Southern Command says",
+      "date": "2026-12-22",
+      "url": "https://edition.cnn.com/2026/12/22/americas/us-military-training-cuba-intl-hnk-ml"
+    },
+    {
+      "title": "UK judge gives life sentence to man in Pelicot-type rape case, hails ex-wife as a \u2018hero of our time\u2019",
+      "date": "2026-12-22",
+      "url": "https://edition.cnn.com/2026/12/21/uk/philip-young-sentencing"
+    },
+    {
+      "title": "Death toll from Serbia\u2019s explosives factory blasts climbs to 20",
+      "date": "2026-12-22",
+      "url": "https://edition.cnn.com/2026/12/22/europe/death-toll-serbias-explosives-factory-intl"
+    },
+    {
+      "title": "Russia\u2019s combat losses may be shocking. After five years of war, don\u2019t expect Putin to waver",
+      "date": "2026-12-22",
+      "url": "https://edition.cnn.com/2026/12/22/europe/russia-ukraine-war-soldiers-deaths-putin-approach-intl"
+    },
+    {
+      "title": "Romania faces \u2018full spectrum\u2019 of Russian hybrid warfare as drone attacks intensify",
+      "date": "2026-12-22",
+      "url": "https://edition.cnn.com/2026/12/21/europe/romania-russia-europe-nato-drone-attacks-intl"
+    }
+  ],
+  "NPR": [
+    {
+      "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+      "date": "2026-12-22",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder"
+    },
+    {
+      "title": "How 'compute' went from a verb to the tech industry's favorite noun",
+      "date": "2026-12-22",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai"
+    },
+    {
+      "title": "2028's presidential swing states could be larger after Democrats won big this year",
+      "date": "2026-12-22",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election"
+    },
+    {
+      "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
+      "date": "2026-12-22",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy"
+    },
+    {
+      "title": "Morning news brief",
+      "date": "2026-12-22",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6081709/morning-news-brief"
+    }
+  ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "Anthropic updates Claude \u2018constitution\u2019 to curb AI misuse",
+      "title": "India vs Sri Lanka LIVE: First T20 cricket international",
       "date": "2026-12-22",
-      "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss"
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss"
     },
     {
-      "title": "UN Security Council recommends Catherine Pollard as interim chief",
+      "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
       "date": "2026-12-22",
-      "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
     },
     {
-      "title": "SpaceX catches Starship booster, part one of double catch",
+      "title": "Is Japan\u2019s $410bn defence overhaul aimed at countering China?",
       "date": "2026-12-22",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss"
     },
     {
-      "title": "Eisenkot leaves for first meeting with President Trump",
+      "title": "Iran to refer UAE to UN Security Council over official\u2019s claim on strikes",
       "date": "2026-12-22",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss"
     },
     {
-      "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+      "title": "Argentina court to announce verdict in trial over Maradona\u2019s 2020 death",
       "date": "2026-12-22",
-      "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss"
+      "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss"
     }
   ],
   "NBC News": [
     {
-      "title": "U.S. airstrike kills Iranians",
+      "title": "Heavy snow brings Seattle airport to a standstill",
       "date": "2026-12-22",
-      "url": "https://www.nbcnews.com/nightly-news/video/u-s-airstrike-kills-iranians-275686981632"
+      "url": "https://www.nbcnews.com/nightly-news/video/heavy-snow-brings-seattle-airport-to-a-standstill-275696709844"
     },
     {
-      "title": "U.S. strikes vehicle in Iraq, killing multiple Iranians, U.S. official says",
+      "title": "Voters outline their hopes and fears about AI in new focus groups",
+      "date": "2026-12-22",
+      "url": "https://www.nbcnews.com/politics/politics-news/voters-outline-hopes-fears-ai-new-focus-groups-rcna615431"
+    },
+    {
+      "title": "25 books NBC News staffers couldn\u2019t stop talking about this year",
+      "date": "2026-12-22",
+      "url": "https://www.nbcnews.com/pop-culture/books/25-books-nbc-news-staffers-couldnt-stop-talking-year-rcna612819"
+    },
+    {
+      "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
       "date": "2026-12-22",
       "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886"
+    },
+    {
+      "title": "Tens of thousands without power as winter storms threaten year\u2019s busiest travel day",
+      "date": "2026-12-22",
+      "url": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-snow-ice-power-cuts-weather-storms-rcna615932"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-22T01:00:39.321648"
+    "updated_at": "2026-12-22T09:00:38.252433"
   }
 }
