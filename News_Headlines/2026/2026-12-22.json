@@ -1,0 +1,74 @@
+{
+  "BBC": [
+    {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "date": "2026-12-22",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+      "date": "2026-12-22",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+      "date": "2026-12-22",
+      "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "date": "2026-12-22",
+      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Why I'm choosing to spend Christmas alone",
+      "date": "2026-12-22",
+      "url": "https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "CNN": [],
+  "NPR": [],
+  "The Guardian": [],
+  "Al Jazeera": [
+    {
+      "title": "Anthropic updates Claude \u2018constitution\u2019 to curb AI misuse",
+      "date": "2026-12-22",
+      "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss"
+    },
+    {
+      "title": "UN Security Council recommends Catherine Pollard as interim chief",
+      "date": "2026-12-22",
+      "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss"
+    },
+    {
+      "title": "SpaceX catches Starship booster, part one of double catch",
+      "date": "2026-12-22",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss"
+    },
+    {
+      "title": "Eisenkot leaves for first meeting with President Trump",
+      "date": "2026-12-22",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss"
+    },
+    {
+      "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+      "date": "2026-12-22",
+      "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss"
+    }
+  ],
+  "NBC News": [
+    {
+      "title": "U.S. airstrike kills Iranians",
+      "date": "2026-12-22",
+      "url": "https://www.nbcnews.com/nightly-news/video/u-s-airstrike-kills-iranians-275686981632"
+    },
+    {
+      "title": "U.S. strikes vehicle in Iraq, killing multiple Iranians, U.S. official says",
+      "date": "2026-12-22",
+      "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886"
+    }
+  ],
+  "_meta": {
+    "updated_at": "2026-12-22T01:00:39.321648"
+  }
+}
