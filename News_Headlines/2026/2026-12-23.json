@@ -1,14 +1,19 @@
 {
   "BBC": [
     {
-      "title": "Clint Eastwood: Giant of American cinema who spent decades at the top",
+      "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
       "date": "2026-12-23",
-      "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
       "date": "2026-12-23",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Joanne Young praised for 'remarkable' volunteering during court case",
+      "date": "2026-12-23",
+      "url": "https://www.bbc.co.uk/news/articles/cqy00g67lxndo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
@@ -16,67 +21,88 @@
       "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "title": "Pet owners given more information on vet costs as reforms kick in",
       "date": "2026-12-23",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Exceptionally mild weather could break Christmas temperature records",
-      "date": "2026-12-23",
-      "url": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
+    {
+      "title": "Incessant Russian bombardment turns major Ukrainian city into \u2018a living hell\u2019",
+      "date": "2026-12-23",
+      "url": "https://edition.cnn.com/2026/12/23/europe/russian-bombardment-zaphorizhzhia-ukraine-intl"
+    },
+    {
+      "title": "Trump\u2019s threats and a spiraling economic crisis deepens the Christmas misery for Cubans",
+      "date": "2026-12-23",
+      "url": "https://edition.cnn.com/2026/12/23/americas/cuba-us-tensions-mood-in-havana-latam-hnk-intl"
+    },
     {
       "title": "At least 23 people die after a landslide in Peru amid warnings about the effects of \u2018El Ni\u00f1o\u2019",
       "date": "2026-12-23",
       "url": "https://edition.cnn.com/2026/12/22/americas/peru-landslide-after-el-nino-effect-warnings-intl-latam"
     }
   ],
-  "NPR": [],
+  "NPR": [
+    {
+      "title": "Trump upended education in America. What can a new Congress do about it?",
+      "date": "2026-12-23",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress"
+    },
+    {
+      "title": "Before patients can get psychedelics, the DEA has to relax its regulations",
+      "date": "2026-12-23",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule"
+    },
+    {
+      "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+      "date": "2026-12-23",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development"
+    },
+    {
+      "title": "Trump has transformed government's oversight offices. Watchdog groups sound the alarm",
+      "date": "2026-12-23",
+      "url": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general"
+    },
+    {
+      "title": "Women are becoming grandmothers later. What that means for families",
+      "date": "2026-12-23",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare"
+    }
+  ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "Plane\u2019s dicey landing in Las Vegas",
+      "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
       "date": "2026-12-23",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss"
     },
     {
-      "title": "UN says \u2018exceptional\u2019 El Nino will peak in January, then remain strong",
+      "title": "Israeli attacks kill at least five people in Gaza",
       "date": "2026-12-23",
-      "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss"
     },
     {
-      "title": "Anthropic\u2019s safety controls cannot stop rogue AI, report finds",
+      "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
       "date": "2026-12-23",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss"
     },
     {
-      "title": "Trump meets Israel\u2019s Eisenkot, says he has \u2018no immediate plan\u2019 on Iran",
+      "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
       "date": "2026-12-23",
-      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss"
     },
     {
-      "title": "Anti-Eisenkot government protests in Israel",
+      "title": "Are the US and Israel shifting strategy in the war on Iran?",
       "date": "2026-12-23",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss"
     }
   ],
   "NBC News": [
     {
-      "title": "Clint Eastwood dead at 96: Looking back at his acting career and legacy",
+      "title": "Clint Eastwood, Hollywood icon turned political leading man, dies at 96",
       "date": "2026-12-23",
-      "url": "https://www.nbcnews.com/video/clint-eastwood-dead-at-96-looking-back-on-his-acting-career-and-legacy-275769925587"
-    },
-    {
-      "title": "\u2018We need more space\u2019: Trump says Red Cross building would be used to expand White House",
-      "date": "2026-12-23",
-      "url": "https://www.nbcnews.com/video/trump-says-red-cross-building-would-be-used-to-expand-white-house-275756613585"
-    },
-    {
-      "title": "Air Force veteran wages new battle for healthcare coverage",
-      "date": "2026-12-23",
-      "url": "https://www.nbcnews.com/nightly-news/video/air-force-veteran-wages-new-battle-for-healthcare-coverage-275756613661"
+      "url": "https://www.nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300"
     },
     {
       "title": "Major storm threatens holiday travel coast-to-coast",
@@ -84,12 +110,22 @@
       "url": "https://www.nbcnews.com/nightly-news/video/major-storm-threatens-holiday-travel-coast-to-coast-275754053976"
     },
     {
-      "title": "Clint Eastwood, Hollywood icon turned political leading man, dies at 96",
+      "title": "Jolly and jacked: The protein-maxxing craze comes for holiday treats",
       "date": "2026-12-23",
-      "url": "https://www.nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300"
+      "url": "https://www.nbcnews.com/pop-culture/lifestyle/protein-maxxing-craze-holiday-treats-rcna615261"
+    },
+    {
+      "title": "Christmas storm snarls holiday travel with deadly tornadoes, blizzards",
+      "date": "2026-12-23",
+      "url": "https://www.nbcnews.com/weather/winter-weather/winter-weather-christmas-travel-storm-snow-rain-tornados-rcna616100"
+    },
+    {
+      "title": "\u2018He was Hollywood\u2019: Tributes pour in for Clint Eastwood",
+      "date": "2026-12-23",
+      "url": "https://www.nbcnews.com/pop-culture/movies/clint-eastwood-dead-tributes-hollywood-spielberg-schwarzenegger-actor-rcna616097"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-23T01:00:39.199790"
+    "updated_at": "2026-12-23T09:00:37.690922"
   }
 }
