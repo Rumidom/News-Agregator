@@ -1,0 +1,80 @@
+{
+  "BBC": [
+    {
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+      "date": "2026-12-24",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Drone restrictions introduced at over 150 UK defence sites",
+      "date": "2026-12-24",
+      "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Who died in 2026? Notable deaths of the year",
+      "date": "2026-12-24",
+      "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "date": "2026-12-24",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+      "date": "2026-12-24",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "CNN": [
+    {
+      "title": "Christmas ceasefire begins in Ukraine after deadly Russian barrage",
+      "date": "2026-12-24",
+      "url": "https://edition.cnn.com/2026/12/23/europe/russia-ukraine-attacks-christmas-ceasefire-intl"
+    }
+  ],
+  "NPR": [],
+  "The Guardian": [],
+  "Al Jazeera": [
+    {
+      "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
+      "date": "2026-12-24",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss"
+    },
+    {
+      "title": "Can West Africa stay economically united after the Sahel split?",
+      "date": "2026-12-24",
+      "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss"
+    },
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine over \u2018unauthorized drone use\u2019",
+      "date": "2026-12-24",
+      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss"
+    },
+    {
+      "title": "US judge halts Trump administration\u2019s bid to expel Somali refugees",
+      "date": "2026-12-24",
+      "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss"
+    },
+    {
+      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "date": "2026-12-24",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss"
+    }
+  ],
+  "NBC News": [
+    {
+      "title": "Ukraine and Russia begin Christmas ceasefire after deadly barrage",
+      "date": "2026-12-24",
+      "url": "https://www.nbcnews.com/nightly-news/video/ukraine-and-russia-begin-christmas-ceasefire-after-deadly-barrage-275814469933"
+    },
+    {
+      "title": "Trump announces extension of Chinese trade deal",
+      "date": "2026-12-24",
+      "url": "https://www.nbcnews.com/nightly-news/video/trump-announces-extension-of-chinese-trade-deal-275819077937"
+    }
+  ],
+  "_meta": {
+    "updated_at": "2026-12-24T01:00:38.265566"
+  }
+}
