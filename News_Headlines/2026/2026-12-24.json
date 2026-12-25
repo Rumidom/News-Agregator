@@ -1,34 +1,49 @@
 {
   "BBC": [
     {
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "date": "2026-12-24",
       "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Drone restrictions introduced at over 150 UK defence sites",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
       "date": "2026-12-24",
-      "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Who died in 2026? Notable deaths of the year",
+      "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
       "date": "2026-12-24",
-      "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "One in four Church of England senior bishop posts vacant at Christmas",
+      "title": "Storms bring flight chaos and flood warnings to US",
       "date": "2026-12-24",
-      "url": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Australian mainland set for first white Christmas in 20 years",
+      "title": "Spacewalk disrupted by 'finicky' connector on International Space Station",
       "date": "2026-12-24",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
     {
-      "title": "Christmas ceasefire begins in Ukraine after deadly Russian barrage",
+      "title": "Ukrainians doubtful of lasting ceasefire, but it provides a glimmer of hope",
+      "date": "2026-12-24",
+      "url": "https://edition.cnn.com/2026/12/24/europe/ceasefire-ukraine-russia-hope-intl"
+    },
+    {
+      "title": "\u201cWhat kind of Christmas can we have?\u201d Venezuelans still search for remains of victims six months after double earthquake",
+      "date": "2026-12-24",
+      "url": "https://edition.cnn.com/2026/12/24/americas/venezuelans-double-earthquake-search-christmas-holiday-latam-intl"
+    },
+    {
+      "title": "Dutch court orders Meta to stop selling smart glasses over privacy infringement",
+      "date": "2026-12-24",
+      "url": "https://edition.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl"
+    },
+    {
+      "title": "Christmas ceasefire takes hold in Ukraine after deadly Russian barrage",
       "date": "2026-12-24",
       "url": "https://edition.cnn.com/2026/12/23/europe/russia-ukraine-attacks-christmas-ceasefire-intl"
     },
@@ -36,14 +51,24 @@
       "title": "UN names first caretaker secretary-general in 65 years after failing to agree on permanent leader",
       "date": "2026-12-24",
       "url": "https://edition.cnn.com/2026/12/23/world/un-secretary-general-caretaker-named-intl"
-    },
-    {
-      "title": "London\u2019s new live facial recognition cameras blur the lines between security and privacy",
-      "date": "2026-12-24",
-      "url": "https://edition.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr"
     }
   ],
   "NPR": [
+    {
+      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+      "date": "2026-12-24",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel"
+    },
+    {
+      "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+      "date": "2026-12-24",
+      "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods"
+    },
+    {
+      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "date": "2026-12-24",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+    },
     {
       "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
       "date": "2026-12-24",
@@ -53,79 +78,64 @@
       "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
       "date": "2026-12-24",
       "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
-    },
-    {
-      "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-      "date": "2026-12-24",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers"
-    },
-    {
-      "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
-      "date": "2026-12-24",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons"
-    },
-    {
-      "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-      "date": "2026-12-24",
-      "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban"
     }
   ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
+      "title": "Libya\u2019s eastern commander hands military command to son in succession move",
       "date": "2026-12-24",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss"
     },
     {
-      "title": "LeBron James sells stake in youth league, retains Nike \u2018lifetime\u2019 status",
+      "title": "What\u2019s behind the $1 trillion US holiday shopping spree?",
       "date": "2026-12-24",
-      "url": "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss"
+      "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss"
     },
     {
-      "title": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
+      "title": "The UN\u2019s blue helmets: Who risks their lives to keep the peace?",
       "date": "2026-12-24",
-      "url": "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss"
     },
     {
-      "title": "Israeli strike kills two in Gaza as children\u2019s hospital generator fails",
+      "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
       "date": "2026-12-24",
-      "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss"
     },
     {
-      "title": "International Stabilisation Force to deploy in Gaza by February",
+      "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
       "date": "2026-12-24",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss"
     }
   ],
   "NBC News": [
     {
-      "title": "Trump announces extension of Chinese trade deal",
+      "title": "Trump tells NBC News he won't veto chip export controls bill",
       "date": "2026-12-24",
-      "url": "https://www.nbcnews.com/nightly-news/video/trump-announces-extension-of-chinese-trade-deal-275819077937"
+      "url": "https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917"
     },
     {
-      "title": "Ukraine and Russia begin Christmas ceasefire after deadly barrage",
+      "title": "Deadly holiday storm hits East Coast after pummeling Midwest",
       "date": "2026-12-24",
-      "url": "https://www.nbcnews.com/nightly-news/video/ukraine-and-russia-begin-christmas-ceasefire-after-deadly-barrage-275814469933"
+      "url": "https://www.today.com/video/deadly-holiday-storm-hits-east-coast-after-pummeling-midwest-275834437892"
     },
     {
-      "title": "Watching the NFL and NBA this Christmas weekend? We got you covered.",
+      "title": "Megaspeed is facing criminal charges in Singapore",
       "date": "2026-12-24",
-      "url": "https://www.nbcnews.com/sports/nfl/nba-nfl-christmas-packers-bears-knicks-spurs-guide-results-rcna616170"
+      "url": "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278"
     },
     {
-      "title": "Watching the NFL and NBA this Christmas weekend? We got you covered.",
+      "title": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
       "date": "2026-12-24",
-      "url": "https://www.nbcnews.com/sports/nfl/nba-nfl-christmas-packers-bears-knicks-spurs-guide-results-rcna616170"
+      "url": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267"
     },
     {
-      "title": "Trump announces extension of Chinese trade deal",
+      "title": "Santa tracker: Follow the sleigh's Christmas Eve journey around the globe",
       "date": "2026-12-24",
-      "url": "https://www.nbcnews.com/nightly-news/video/trump-announces-extension-of-chinese-trade-deal-275819077937"
+      "url": "https://www.nbcnews.com/video/santa-tracker-follow-the-sleigh-s-christmas-eve-journey-around-the-globe-275842117932"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-24T09:00:38.302900"
+    "updated_at": "2026-12-24T21:00:38.746440"
   }
 }
