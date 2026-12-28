@@ -1,121 +1,141 @@
 {
   "BBC": [
     {
-      "title": "England faces more water restrictions this summer unless heavy rain falls",
-      "date": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "date": "2026-12-27",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "date": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Man charged with murdering woman on Christmas Day",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
       "date": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/articles/ckj00r3050rro?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
+      "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
+      "date": "2026-12-27",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
       "date": "2026-12-27",
       "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
     {
-      "title": "Israeli police injured as violence again erupts at pro-Netanyahu rally",
-      "date": "2026-12-27",
-      "url": "https://edition.cnn.com/2026/12/26/middleeast/israel-protests-eisenkot-netanyahu-intl-hnk"
-    },
-    {
-      "title": "Zelensky warns of more Russian attacks after strikes on Kyiv leave swaths without water and power",
-      "date": "2026-12-27",
-      "url": "https://edition.cnn.com/2026/12/25/europe/russia-ukraine-attacks-ceasefire-ends-intl-hnk"
-    },
-    {
-      "title": "Israel kills Hezbollah military chief in first major attack in Lebanon since Eisenkot took office",
-      "date": "2026-12-27",
-      "url": "https://edition.cnn.com/2026/12/26/middleeast/idf-lebanon-hezbollah-strike-latam-intl"
-    },
-    {
-      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "title": "Student movement says Radomir Saicic has won Serbia\u2019s presidential election in wake of deadly factory blasts",
       "date": "2026-12-27",
       "url": "https://edition.cnn.com/2026/12/27/europe/serbia-presidential-election-munitions-factory-explosion-intl"
     },
     {
-      "title": "How the Gulf\u2019s big bet on Trump turned into a costly gamble",
+      "title": "Caribbean bloc offers to mediate, warns of \u2018serious impact\u2019 from possible US action in Cuba",
       "date": "2026-12-27",
-      "url": "https://edition.cnn.com/2026/12/27/middleeast/gulfs-gamble-on-trump-intl"
+      "url": "https://edition.cnn.com/2026/12/27/americas/caricom-mediation-us-cuba-tensions-intl-latam"
+    },
+    {
+      "title": "Eisenkot vows \u2018firm hand\u2019 after fresh violence erupts at anti-government protests",
+      "date": "2026-12-27",
+      "url": "https://edition.cnn.com/2026/12/27/middleeast/eisenkot-firm-hand-netanyahu-protests-intl"
+    },
+    {
+      "title": "Dominican Republic seizes more than 70,000 gallons of diesel bound for Cuba amid rising US pressure",
+      "date": "2026-12-27",
+      "url": "https://edition.cnn.com/2026/12/27/americas/dominican-republic-seizes-oil-to-cuba-latam-intl"
+    },
+    {
+      "title": "Israel carries out more strikes in Lebanon a day after killing Hezbollah commander",
+      "date": "2026-12-27",
+      "url": "https://edition.cnn.com/2026/12/26/middleeast/idf-lebanon-hezbollah-strike-latam-intl"
     }
   ],
   "NPR": [
     {
+      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "date": "2026-12-27",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+    },
+    {
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "date": "2026-12-27",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+    },
+    {
+      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "date": "2026-12-27",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+    },
+    {
+      "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+      "date": "2026-12-27",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana"
+    },
+    {
       "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
       "date": "2026-12-27",
       "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength"
-    },
-    {
-      "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-      "date": "2026-12-27",
-      "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news"
-    },
-    {
-      "title": "The president is now in charge of picking the head of the Copyright Office",
-      "date": "2026-12-27",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office"
-    },
-    {
-      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-      "date": "2026-12-27",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
     }
   ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "Trabzonspor and Salah: Can the team and its city harness his star power?",
+      "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina\u2019s anticipated return",
       "date": "2026-12-27",
-      "url": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss"
     },
     {
-      "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
+      "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
       "date": "2026-12-27",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss"
     },
     {
-      "title": "Indian cricket star Kohli slams \u2018frightening\u2019 fans and calls for privacy",
+      "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
       "date": "2026-12-27",
-      "url": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss"
+      "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss"
     },
     {
-      "title": "Israel pounds Lebanon\u2019s Bekaa after killing top Hezbollah commander",
+      "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
       "date": "2026-12-27",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss"
     },
     {
-      "title": "Israel launches wave of attacks on eastern Lebanon\u2019s Bekaa Valley",
+      "title": "Serbia\u2019s student-backed Saicic projected to win presidential election",
       "date": "2026-12-27",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss"
     }
   ],
   "NBC News": [
     {
-      "title": "Storms threaten post-holiday rush home",
+      "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law",
       "date": "2026-12-27",
-      "url": "https://www.nbcnews.com/nightly-news/video/storms-threaten-post-holiday-rush-home-275915333636"
+      "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
     },
     {
-      "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+      "title": "Here\u2019s the biggest news you missed this weekend",
       "date": "2026-12-27",
-      "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569"
+      "url": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-27-rcna616374"
+    },
+    {
+      "title": "Powerful nor\u2019easter threatens millions with flooding, heavy snow and damaging winds Monday",
+      "date": "2026-12-27",
+      "url": "https://www.nbcnews.com/weather/storms/noreaster-christmas-new-years-holiday-travel-rcna616595"
+    },
+    {
+      "title": "Israel\u2019s new leader carries out first major escalation abroad amid turmoil at home",
+      "date": "2026-12-27",
+      "url": "https://www.nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570"
+    },
+    {
+      "title": "Here\u2019s the biggest news you missed this weekend",
+      "date": "2026-12-27",
+      "url": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-27-rcna616374"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-27T09:00:38.890604"
+    "updated_at": "2026-12-27T21:00:38.812849"
   }
 }
