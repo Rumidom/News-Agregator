@@ -1,80 +1,141 @@
 {
   "BBC": [
     {
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "date": "2026-12-28",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "UK should condemn US strike on Cuba as illegal, says senior Labour MP",
+      "date": "2026-12-28",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "date": "2026-12-28",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+      "date": "2026-12-28",
+      "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
       "date": "2026-12-28",
       "url": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "date": "2026-12-28",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "date": "2026-12-28",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Colder air to return to UK this week with chances for snow",
-      "date": "2026-12-28",
-      "url": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Surprise sisters and epic adventures - five remarkable stories we heard this year",
-      "date": "2026-12-28",
-      "url": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
     {
-      "title": "Caribbean bloc offers to mediate, warns of \u2018serious impact\u2019 from possible US action in Cuba",
+      "title": "As Trump announces attack in Havana, the rocky US-Cuba relationship comes into focus",
+      "date": "2026-12-28",
+      "url": "https://edition.cnn.com/2026/12/23/americas/us-cuba-relationship-history-amid-tensions-latam-intl"
+    },
+    {
+      "title": "Two years after Assad\u2019s fall, Syrians\u2019 optimism is fading",
+      "date": "2026-12-28",
+      "url": "https://edition.cnn.com/2026/12/28/middleeast/bashar-al-assad-syria-two-years-on-intl"
+    },
+    {
+      "title": "Ousted leader Sheikh Hasina fails to return to Bangladesh, where she faces a death sentence",
+      "date": "2026-12-28",
+      "url": "https://edition.cnn.com/2026/12/28/asia/sheikh-hasina-bangladesh-return-india-intl-hnk"
+    },
+    {
+      "title": "Japan executes 2 death row inmates including 2016 care home killer",
+      "date": "2026-12-28",
+      "url": "https://edition.cnn.com/2026/12/28/asia/japan-execution-care-home-killer-intl-hnk"
+    },
+    {
+      "title": "Trump says US has a \u2018chance to free Cuba\u2019 as concerned Caribbean nations offer to mediate",
       "date": "2026-12-28",
       "url": "https://edition.cnn.com/2026/12/27/americas/caricom-mediation-us-cuba-tensions-intl-latam"
     }
   ],
-  "NPR": [],
+  "NPR": [
+    {
+      "title": "Remembering the actors, writers and artists we lost in 2026",
+      "date": "2026-12-28",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026"
+    },
+    {
+      "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+      "date": "2026-12-28",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury"
+    },
+    {
+      "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
+      "date": "2026-12-28",
+      "url": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health"
+    },
+    {
+      "title": "How botched executions and a firing squad defined the death penalty in 2026",
+      "date": "2026-12-28",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions"
+    },
+    {
+      "title": "Crime keeps falling. Researchers are studying ways to keep it that way",
+      "date": "2026-12-28",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines"
+    }
+  ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "Japan executes two death-row inmates, local media report",
+      "title": "Bernie Sanders calls for urgent guardrails on AI",
       "date": "2026-12-28",
-      "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss"
     },
     {
-      "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+      "title": "Kremlin condemns US strike on Cuba, calling it \u2018unprovoked\u2019",
       "date": "2026-12-28",
-      "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss"
     },
     {
-      "title": "Three explosions in Beirut\u2019s southern suburbs",
+      "title": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
       "date": "2026-12-28",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss"
     },
     {
-      "title": "China\u2019s economy is entering 2027 burdened by consumers who won\u2019t spend",
+      "title": "Patrick Mahomes inspires Kansas City Chiefs\u2019 win over San Francisco 49ers",
       "date": "2026-12-28",
-      "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss"
+      "url": "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers?traffic_source=rss"
     },
     {
-      "title": "LIVE: Bangladesh on edge before Sheikh Hasina\u2019s potential return from India",
+      "title": "Cuba\u2019s ambassador to Qatar strongly condemns US attack on Cuba",
       "date": "2026-12-28",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss"
     }
   ],
   "NBC News": [
     {
-      "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+      "title": "U.S. launches military strike on Cuba",
       "date": "2026-12-28",
-      "url": "https://www.nbcnews.com/nightly-news/video/lawmakers-warn-trump-against-military-action-in-cuba-as-u-s-flexes-muscle-275929157711"
+      "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
     },
     {
-      "title": "Wishes for 2027 written on New Year\u2019s confetti will rain down on Times Square",
+      "title": "Rubio had been in direct contact with Cuban officials ahead of U.S. strikes",
       "date": "2026-12-28",
-      "url": "https://www.nbcnews.com/nightly-news/video/wishes-for-2027-written-on-new-year-s-confetti-will-rain-down-on-times-square-275929669545"
+      "url": "https://www.nbcnews.com/video/rubio-had-been-in-direct-contact-with-cuban-officials-ahead-of-u-s-strikes-275942469800"
+    },
+    {
+      "title": "Cuban Americans describe hope: \u2018I feel very emotional thinking about my family\u2019",
+      "date": "2026-12-28",
+      "url": "https://www.nbcnews.com/video/cuban-americans-feeling-very-emotional-thinking-of-generations-who-hoped-for-a-free-cuba-275944517563"
+    },
+    {
+      "title": "NBC News\u2019 Tom Llamas sheds light on Cuban strife pre-U.S. strike",
+      "date": "2026-12-28",
+      "url": "https://www.nbcnews.com/video/nbc-news-tom-llamas-sheds-light-on-cuban-strife-pre-u-s-strike-275942469534"
+    },
+    {
+      "title": "NBC News\u2019 Jos\u00e9 D\u00edaz-Balart examines past U.S.-Cuba military tensions",
+      "date": "2026-12-28",
+      "url": "https://www.nbcnews.com/video/nbc-news-jose-diaz-balart-examines-past-u-s-cuba-military-tensions-275943493706"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-28T01:00:39.251905"
+    "updated_at": "2026-12-28T09:00:37.444444"
   }
 }
