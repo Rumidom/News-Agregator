@@ -1,14 +1,19 @@
 {
   "BBC": [
     {
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
       "date": "2026-12-30",
       "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
       "date": "2026-12-30",
-      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "New UK-funded French task force to target small boat crossings from remote spots",
+      "date": "2026-12-30",
+      "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -16,54 +21,116 @@
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "title": "Man charged with murder of woman in Dulwich",
       "date": "2026-12-30",
-      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Newly released government files show concerns over George Best's funeral funding",
-      "date": "2026-12-30",
-      "url": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss"
     }
   ],
-  "CNN": [],
-  "NPR": [],
+  "CNN": [
+    {
+      "title": "Tens of thousands left without power as Russia strikes Ukraine ahead of New Year ceasefire",
+      "date": "2026-12-30",
+      "url": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+    },
+    {
+      "title": "\u2018It\u2019s been a whirlwind\u2019: Thousands of Americans feared stranded in Cuba after US strikes",
+      "date": "2026-12-30",
+      "url": "https://edition.cnn.com/2026/12/30/americas/americans-stranded-in-cuba-latam-hk-intl"
+    },
+    {
+      "title": "See how London\u2019s police are tackling the gangs behind a phone-snatching epidemic",
+      "date": "2026-12-30",
+      "url": "https://edition.cnn.com/2026/12/30/europe/london-police-phone-snatching-intl"
+    },
+    {
+      "title": "US-born 11-year-old boy enthroned as new Mongolian spiritual leader",
+      "date": "2026-12-30",
+      "url": "https://edition.cnn.com/2026/12/30/asia/mongolia-spiritual-leader-china-criticism-intl-hnk"
+    }
+  ],
+  "NPR": [
+    {
+      "title": "Five moments that defined the U.S.-Cuba relationship",
+      "date": "2026-12-30",
+      "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship"
+    },
+    {
+      "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+      "date": "2026-12-30",
+      "url": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses"
+    },
+    {
+      "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
+      "date": "2026-12-30",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices"
+    },
+    {
+      "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
+      "date": "2026-12-30",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction"
+    },
+    {
+      "title": "How the social safety net has shrunk under Trump",
+      "date": "2026-12-30",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net"
+    }
+  ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+      "title": "Fan violence halts football game in Mogadishu",
       "date": "2026-12-30",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss"
     },
     {
-      "title": "Yemen\u2019s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "title": "Iraq says progress made in al-Zaidi\u2019s talks with Iran-aligned armed group",
       "date": "2026-12-30",
-      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss"
     },
     {
-      "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+      "title": "Bangladesh launches security crackdown after Sheikh Hasina\u2019s failed return",
       "date": "2026-12-30",
-      "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss"
     },
     {
-      "title": "US arrests businessman with alleged ties to Venezuela\u2019s Nicolas Maduro",
+      "title": "Why Iran has warned South Korea over naval operations near Hormuz",
       "date": "2026-12-30",
-      "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss"
     },
     {
-      "title": "Muslims in German town to lose prayer space after AfD resolution",
+      "title": "Amsterdam protesters condemn US military strikes on Cuba",
       "date": "2026-12-30",
-      "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss"
     }
   ],
   "NBC News": [
     {
+      "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
+      "date": "2026-12-30",
+      "url": "https://www.nbcnews.com/weather/storms/tornado-threat-los-angeles-california-rain-snow-storm-rcna616992"
+    },
+    {
       "title": "Trump says weapons in Cuba could have come from Iran",
       "date": "2026-12-30",
       "url": "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671"
+    },
+    {
+      "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+      "date": "2026-12-30",
+      "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019"
+    },
+    {
+      "title": "The year in Trump\u2019s immigration crackdown: Record arrests, fatal shootings",
+      "date": "2026-12-30",
+      "url": "https://www.nbcnews.com/news/us-news/us-immigration-data-2026-ice-trump-border-patrol-rcna612654"
+    },
+    {
+      "title": "\u2018Dune: Part Three\u2019 set to hit Chinese theaters despite backlash over Dalai Lama comment",
+      "date": "2026-12-30",
+      "url": "https://www.nbcnews.com/world/asia/dune-part-three-set-release-china-previews-canceled-dalai-lama-rcna617008"
     }
   ],
   "_meta": {
-    "updated_at": "2026-12-30T01:00:38.870102"
+    "updated_at": "2026-12-30T09:00:38.006375"
   }
 }
