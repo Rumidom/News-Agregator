@@ -1,6 +1,11 @@
 {
   "BBC": [
     {
+      "title": "Watch: How fresh attacks on Iran by US and Israel have unfolded",
+      "date": "2027-01-02",
+      "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
       "date": "2027-01-02",
       "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
@@ -11,58 +16,79 @@
       "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "'We're hearing sirens sound' - BBC reporter in Jerusalem",
+      "title": "Middle East conflict could tip world closer to recession, economist warns",
       "date": "2027-01-02",
-      "url": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Storm Eric brings snow and ice for parts of the UK",
       "date": "2027-01-02",
       "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "How Pepsi lost its fizz in the soda wars",
-      "date": "2027-01-02",
-      "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "CNN": [
+    {
+      "title": "He spent months interrogating Saddam Hussein. Their conversations offer lessons for today\u2019s volatile world",
+      "date": "2027-01-02",
+      "url": "https://edition.cnn.com/2027/01/02/world/george-piro-saddam-hussein-interrogation"
+    },
+    {
+      "title": "A new state-funded film in Russia is a hit with Putin but even state media says it sanitizes history",
+      "date": "2027-01-02",
+      "url": "https://edition.cnn.com/2027/01/02/europe/russia-peter-the-great-movie-intl"
+    },
     {
       "title": "Inside the Cuban military drone facility hit by US airstrikes",
       "date": "2027-01-02",
       "url": "https://edition.cnn.com/2027/01/01/americas/inside-cuban-drone-facility-us-airstrikes-intl-latam"
     }
   ],
-  "NPR": [],
+  "NPR": [
+    {
+      "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+      "date": "2027-01-02",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage"
+    },
+    {
+      "title": "What to do if you're having trouble getting your estrogen patch",
+      "date": "2027-01-02",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq"
+    }
+  ],
   "The Guardian": [],
   "Al Jazeera": [
     {
-      "title": "Explosions rock Baghdad\u2019s Green Zone after strikes on PMF headquarters",
+      "title": "Iran\u2019s top security official vows retaliation",
       "date": "2027-01-02",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss"
     },
     {
-      "title": "Brighton vs Manchester United: Premier League \u2013 teams, prediction, lineups",
+      "title": "World reacts to renewed US-Israeli attacks on Iran",
       "date": "2027-01-02",
-      "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss"
     },
     {
-      "title": "France reels as \u2018unprecedented\u2019 Storm Eric leaves 550,000 without power",
+      "title": "America\u2019s military supremacy is exposing the limits of its power",
       "date": "2027-01-02",
-      "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
+      "url": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss"
     },
     {
-      "title": "US Media reports Israel tried to assassinate Iran\u2019s Supreme Leader",
+      "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
       "date": "2027-01-02",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss"
     },
     {
-      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+      "title": "As US, Israel resume strikes on Iran, what happens next?",
       "date": "2027-01-02",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
+      "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss"
     }
   ],
   "NBC News": [
+    {
+      "title": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3",
+      "date": "2027-01-02",
+      "url": "https://www.nbcnews.com/politics/congress/ro-khanna-trump-articles-impeachment-iran-cuba-rcna617428"
+    },
     {
       "title": "Trump alleges that Iran was trying to develop chemical weapons",
       "date": "2027-01-02",
@@ -82,14 +108,9 @@
       "title": "NBC News correspondent reports from air raid bunker in Tel Aviv amid Iran retaliatory strikes",
       "date": "2027-01-02",
       "url": "https://www.nbcnews.com/video/nbc-news-correspondent-reports-from-air-raid-bunker-in-tel-aviv-amid-iran-retaliatory-strikes-276183109846"
-    },
-    {
-      "title": "JetBlue plane crash lands at Florida airport",
-      "date": "2027-01-02",
-      "url": "https://www.nbcnews.com/nightly-news/video/jetblue-plane-crash-lands-at-florida-airport-276186693547"
     }
   ],
   "_meta": {
-    "updated_at": "2027-01-02T01:00:39.184362"
+    "updated_at": "2027-01-02T09:00:39.062834"
   }
 }
